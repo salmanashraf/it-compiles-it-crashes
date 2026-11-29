@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/ChatScreen.kt">
+	<error line="24" column="5" severity="warning" message="This @Composable function emits content but doesn&apos;t have a modifier parameter.
+See https://mrmans0n.github.io/compose-rules/rules/#when-should-i-expose-modifier-parameters for more information." source="detekt.ModifierMissing" />
+	<error line="24" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="43" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/ChatRepository.kt">
+	<error line="58" column="14" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="58" column="14" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+</file>
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/di/NetworkModule.kt">
+	<error line="23" column="23" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/ChatSocket.kt">
+	<error line="44" column="35" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/CurrentUserProvider.kt">
+	<error line="8" column="9" severity="warning" message="id is returning a constant. Prefer declaring a constant instead." source="detekt.FunctionOnlyReturningConstant" />
+</file>
+<file name="projects/haiku/T11/s1/app/src/main/java/com/example/chat/ChatViewModel.kt">
+	<error line="31" column="65" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

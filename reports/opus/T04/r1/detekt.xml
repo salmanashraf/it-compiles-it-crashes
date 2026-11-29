@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T04/r1/app/src/main/java/com/example/app/CameraScreen.kt">
+	<error line="112" column="5" severity="warning" message="Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior.
+If restarting the effect is ok, you can add the reference to this parameter as a key in that effect, so when the parameter changes, a new effect is created.
+However, if the effect is not to be restarted, you will need to use `rememberUpdatedState` on the parameter and use its result in the effect.
+See https://mrmans0n.github.io/compose-rules/rules/#be-mindful-of-the-arguments-you-use-inside-of-a-restarting-effect for more information." source="detekt.LambdaParameterInRestartableEffect" />
+	<error line="111" column="5" severity="warning" message="Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior.
+If restarting the effect is ok, you can add the reference to this parameter as a key in that effect, so when the parameter changes, a new effect is created.
+However, if the effect is not to be restarted, you will need to use `rememberUpdatedState` on the parameter and use its result in the effect.
+See https://mrmans0n.github.io/compose-rules/rules/#be-mindful-of-the-arguments-you-use-inside-of-a-restarting-effect for more information." source="detekt.LambdaParameterInRestartableEffect" />
+	<error line="133" column="5" severity="warning" message="Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior.
+If restarting the effect is ok, you can add the reference to this parameter as a key in that effect, so when the parameter changes, a new effect is created.
+However, if the effect is not to be restarted, you will need to use `rememberUpdatedState` on the parameter and use its result in the effect.
+See https://mrmans0n.github.io/compose-rules/rules/#be-mindful-of-the-arguments-you-use-inside-of-a-restarting-effect for more information." source="detekt.LambdaParameterInRestartableEffect" />
+	<error line="133" column="5" severity="warning" message="Lambda parameters in a composable function should be in present tense, not past tense.
+Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc.
+See https://mrmans0n.github.io/compose-rules/rules/#naming-parameters-properly for more information." source="detekt.ParameterNaming" />
+	<error line="52" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="107" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="130" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="144" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="163" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="211" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="235" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+</checkstyle>

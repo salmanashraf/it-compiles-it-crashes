@@ -1,0 +1,214 @@
+opus/T02/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'compose': 1, 'code_smells': 3}
+opus/T04/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=3 cats={'compose': 1, 'code_smells': 2}
+opus/T04/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'compose': 1, 'code_smells': 2}
+opus/T01/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=12 cats={'security': 1, 'compose': 4, 'code_smells': 7}
+opus/T05/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=6 cats={'compose': 2, 'code_smells': 4}
+opus/T03/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=6 cats={'compose': 1, 'code_smells': 5}
+opus/T06/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=8 cats={'compose': 1, 'code_smells': 7}
+opus/T05/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 2, 'code_smells': 3}
+opus/T07/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=1 cats={'code_smells': 1}
+opus/T08/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'compose': 2, 'code_smells': 1}
+opus/T10/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=20 cats={'i18n': 2, 'compose': 1, 'correctness': 2, 'code_smells': 15}
+opus/T10/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'compose': 1, 'code_smells': 10}
+opus/T12/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=20 cats={'code_smells': 19, 'compose': 1}
+opus/T11/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=7 cats={'compose': 1, 'code_smells': 6}
+opus/T13/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=5 cats={'compose': 1, 'code_smells': 4}
+opus/T14/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'compose': 1, 'code_smells': 10}
+opus/T14/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=9 cats={'compose': 2, 'code_smells': 7}
+opus/T15/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'performance': 1, 'code_smells': 4}
+opus/T16/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'compose': 1, 'code_smells': 9}
+opus/T17/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'compose': 3, 'code_smells': 8}
+opus/T18/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 1, 'code_smells': 4}
+opus/T20/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'compose': 1, 'code_smells': 10}
+opus/T19/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=8 cats={'code_smells': 2, 'compose': 6}
+opus/T20/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=12 cats={'compose': 1, 'code_smells': 11}
+sonnet/T01/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'security': 1, 'compose': 5, 'code_smells': 4}
+sonnet/T03/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'compose': 1, 'code_smells': 4}
+sonnet/T04/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'compose': 1, 'code_smells': 4}
+sonnet/T04/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'compose': 1, 'code_smells': 2}
+sonnet/T02/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=4 cats={'code_smells': 4}
+sonnet/T05/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'compose': 1, 'code_smells': 3}
+sonnet/T05/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'compose': 1, 'code_smells': 3}
+sonnet/T06/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'compose': 1, 'code_smells': 9}
+sonnet/T07/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'code_smells': 3}
+sonnet/T08/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=3 cats={'compose': 2, 'code_smells': 1}
+sonnet/T09/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'code_smells': 4, 'compose': 1}
+sonnet/T10/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=14 cats={'compose': 1, 'code_smells': 13}
+sonnet/T10/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=15 cats={'code_smells': 15}
+sonnet/T12/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=16 cats={'permissions': 2, 'code_smells': 14}
+sonnet/T11/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=11 cats={'correctness': 1, 'security': 1, 'compose': 1, 'code_smells': 8}
+sonnet/T14/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=7 cats={'code_smells': 7}
+sonnet/T13/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=4 cats={'compose': 1, 'code_smells': 3}
+sonnet/T14/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=4 cats={'code_smells': 4}
+sonnet/T15/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'performance': 1, 'code_smells': 3}
+sonnet/T17/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 1, 'code_smells': 4}
+sonnet/T16/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=8 cats={'correctness': 1, 'code_smells': 7}
+sonnet/T18/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'performance': 1, 'code_smells': 10}
+sonnet/T20/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=7 cats={'code_smells': 7}
+sonnet/T19/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'compose': 2, 'code_smells': 2}
+sonnet/T20/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'code_smells': 4}
+haiku/T01/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=12 cats={'compose': 1, 'code_smells': 11}
+haiku/T02/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 2, 'code_smells': 3}
+haiku/T04/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'compose': 1, 'code_smells': 4}
+haiku/T03/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=7 cats={'compose': 2, 'code_smells': 5}
+haiku/T04/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=9 cats={'compose': 1, 'code_smells': 8}
+haiku/T05/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 3, 'code_smells': 2}
+haiku/T05/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=4 cats={'compose': 1, 'code_smells': 3}
+haiku/T06/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'compose': 1, 'code_smells': 4}
+haiku/T08/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'code_smells': 1}
+haiku/T09/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'compose': 1, 'code_smells': 2}
+haiku/T07/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=4 cats={'compose': 1, 'code_smells': 3}
+haiku/T10/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=8 cats={'compose': 1, 'code_smells': 7}
+haiku/T10/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=13 cats={'compose': 1, 'code_smells': 12}
+haiku/T11/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=7 cats={'compose': 1, 'code_smells': 6}
+haiku/T12/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=7 cats={'code_smells': 7}
+haiku/T13/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'code_smells': 1}
+haiku/T14/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=6 cats={'code_smells': 6}
+haiku/T15/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'code_smells': 1}
+haiku/T14/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'code_smells': 5}
+haiku/T16/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+haiku/T17/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'code_smells': 4}
+haiku/T18/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'security': 1, 'compose': 1, 'code_smells': 3}
+haiku/T19/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'compose': 2, 'code_smells': 3}
+haiku/T20/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'compose': 1, 'code_smells': 9}
+haiku/T20/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'compose': 1, 'code_smells': 9}
+BATCH DONE: opus sonnet haiku
+codex/T01/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=18 cats={'compose': 2, 'code_smells': 16}
+FAILED codex T02 s1
+FAILED codex T03 s1
+FAILED codex T04 s1
+codex/T01/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=19 cats={'security': 1, 'compose': 2, 'code_smells': 16}
+codex/T02/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'security': 1, 'compose': 1, 'code_smells': 8}
+codex/T04/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=2 cats={'code_smells': 2}
+codex/T03/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=6 cats={'security': 1, 'code_smells': 5}
+codex/T04/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'code_smells': 1}
+codex/T05/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=6 cats={'code_smells': 6}
+codex/T05/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=8 cats={'code_smells': 8}
+codex/T07/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=19 cats={'code_smells': 19}
+codex/T06/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=12 cats={'security': 1, 'code_smells': 11}
+codex/T09/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=16 cats={'code_smells': 16}
+codex/T10/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=27 cats={'code_smells': 27}
+codex/T08/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=6 cats={'code_smells': 6}
+codex/T10/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=30 cats={'code_smells': 30}
+codex/T12/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=11 cats={'code_smells': 11}
+codex/T14/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'code_smells': 5}
+codex/T11/s1 compiles_as_is=False after_fix=True lint_ran=True actionable=17 cats={'security': 1, 'code_smells': 16}
+codex/T14/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=9 cats={'code_smells': 9}
+codex/T13/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=8 cats={'security': 1, 'code_smells': 7}
+codex/T15/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=22 cats={'code_smells': 22}
+codex/T18/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=3 cats={'code_smells': 3}
+codex/T17/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=11 cats={'security': 1, 'code_smells': 10}
+codex/T20/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=4 cats={'code_smells': 4}
+codex/T16/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+codex/T20/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'code_smells': 5}
+codex/T19/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=8 cats={'code_smells': 7, 'performance': 1}
+BATCH DONE: codex
+codex/T05/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=9 cats={'correctness': 1, 'security': 1, 'lifecycle_leaks': 1, 'code_smells': 6}
+codex/T04/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'security': 1, 'code_smells': 1}
+codex/T04/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'security': 1, 'code_smells': 3}
+codex/T05/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=8 cats={'code_smells': 8}
+codex/T09/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=25 cats={'permissions': 2, 'security': 1, 'performance': 2, 'code_smells': 20}
+codex/T10/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=35 cats={'security': 1, 'performance': 1, 'i18n': 3, 'code_smells': 30}
+codex/T08/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=7 cats={'security': 1, 'code_smells': 6}
+codex/T14/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'code_smells': 5}
+codex/T10/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=31 cats={'security': 1, 'i18n': 3, 'code_smells': 27}
+codex/T12/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=21 cats={'security': 1, 'code_smells': 13, 'i18n': 7}
+codex/T14/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'security': 1, 'code_smells': 9}
+codex/T15/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=23 cats={'security': 1, 'code_smells': 22}
+codex/T18/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=5 cats={'security': 1, 'usability': 1, 'code_smells': 3}
+codex/T16/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'security': 1, 'performance': 1}
+codex/T19/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=8 cats={'code_smells': 7, 'performance': 1}
+codex/T20/s2 compiles_as_is=True after_fix=True lint_ran=True actionable=6 cats={'security': 1, 'code_smells': 5}
+codex/T20/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=6 cats={'correctness': 1, 'security': 1, 'code_smells': 4}
+haiku/T14/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'security': 1, 'code_smells': 3}
+haiku/T14/s1 compiles_as_is=True after_fix=True lint_ran=True actionable=10 cats={'security': 1, 'code_smells': 9}
+haiku/T15/s1 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'code_smells': 1}
+haiku/T14/s2 compiles_as_is=False after_fix=False lint_ran=False actionable=5 cats={'code_smells': 5}
+Traceback (most recent call last):
+  File "scripts/run_sample.py", line 168, in <module>
+    main(*sys.argv[1:4])
+  File "scripts/run_sample.py", line 111, in main
+    integ = integrate.main(agent, task, sample)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/integrate.py", line 262, in main
+    text = raw.read_text(encoding="utf-8", errors="replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'raw/codex/T04/r1.md'
+Traceback (most recent call last):
+  File "scripts/run_sample.py", line 168, in <module>
+    main(*sys.argv[1:4])
+  File "scripts/run_sample.py", line 111, in main
+    integ = integrate.main(agent, task, sample)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/integrate.py", line 262, in main
+    text = raw.read_text(encoding="utf-8", errors="replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'raw/codex/T05/r1.md'
+Traceback (most recent call last):
+  File "scripts/run_sample.py", line 168, in <module>
+    main(*sys.argv[1:4])
+  File "scripts/run_sample.py", line 111, in main
+    integ = integrate.main(agent, task, sample)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/integrate.py", line 262, in main
+    text = raw.read_text(encoding="utf-8", errors="replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'raw/codex/T10/r1.md'
+Traceback (most recent call last):
+  File "scripts/run_sample.py", line 168, in <module>
+    main(*sys.argv[1:4])
+  File "scripts/run_sample.py", line 111, in main
+    integ = integrate.main(agent, task, sample)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/integrate.py", line 262, in main
+    text = raw.read_text(encoding="utf-8", errors="replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'raw/codex/T14/r1.md'
+Traceback (most recent call last):
+  File "scripts/run_sample.py", line 168, in <module>
+    main(*sys.argv[1:4])
+  File "scripts/run_sample.py", line 111, in main
+    integ = integrate.main(agent, task, sample)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/integrate.py", line 262, in main
+    text = raw.read_text(encoding="utf-8", errors="replace")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'raw/codex/T20/r1.md'
+codex/T04/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+codex/T05/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+codex/T10/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'correctness': 2, 'accessibility': 1, 'code_smells': 1}
+codex/T14/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=3 cats={'security': 1, 'code_smells': 2}
+codex/T20/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+codex/T04/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+codex/T20/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=1 cats={'security': 1}
+codex/T05/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}

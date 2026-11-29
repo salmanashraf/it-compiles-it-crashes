@@ -1,0 +1,130 @@
+{
+ "task_id": "T07",
+ "agent": "sonnet",
+ "sample": "s1",
+ "files_labelled": 9,
+ "kotlin_files": 6,
+ "kotlin_loc": 308,
+ "deps": 12,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.searchdemo",
+ "compiles_as_is": false,
+ "build_secs": 8,
+ "build_errors_as_is": {
+  "kotlin_errors": 2,
+  "unresolved_refs": 2,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:29:34 Unresolved reference 'LocalFocusManager'.",
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:56:24 Unresolved reference 'LocalFocusManager'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.06.00->2026.06.01",
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.activity:activity-compose 1.9.1->1.13.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.4->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.4->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.4->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 7,
+  "unresolved_refs": 7,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:15:34 Unresolved reference 'icons'.",
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:16:34 Unresolved reference 'icons'.",
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:17:34 Unresolved reference 'icons'.",
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:29:34 Unresolved reference 'LocalFocusManager'.",
+   "e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:56:24 Unresolved reference 'LocalFocusManager'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchViewModel.kt",
+   "line": "62",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchScreen.kt",
+   "line": "38",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchScreen.kt",
+   "line": "50",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchScreen.kt",
+   "line": "122",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchScreen.kt",
+   "line": "146",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "UnusedPrivateMember",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/ui/SearchScreen.kt",
+   "line": "146",
+   "message": "Private function `SearchScreenPreview` is unused.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/searchdemo/data/ItemRepository.kt",
+   "line": "50",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 7,
+ "actionable_count": 3,
+ "severity_weighted": 3,
+ "by_category": {
+  "code_smells": 3
+ },
+ "unmapped_rules": []
+}

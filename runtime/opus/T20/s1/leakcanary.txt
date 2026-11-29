@@ -1,0 +1,2 @@
+--------- beginning of main
+11-29 01:49:07.620  1060  1074 D LeakCanary: LeakCanary is running and ready to detect memory leaks.

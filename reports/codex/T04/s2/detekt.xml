@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/codex/T04/s2/app/src/main/java/com/example/cameraphoto/MainViewModel.kt">
+	<error line="41" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+</file>
+</checkstyle>

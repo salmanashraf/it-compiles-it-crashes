@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+title: "It Compiles, It Crashes: A Pilot Study of Platform Quality in Android Code Written by Four LLM Coding Agents"
+authors:
+  - family-names: Ashraf
+    given-names: Salman
+date-released: 2026-12-01
+version: "1.0"
+license: MIT
+type: dataset
+keywords: [LLM code generation, coding agents, Android, code quality, static analysis, program repair]

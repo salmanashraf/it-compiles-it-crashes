@@ -1,0 +1,108 @@
+{
+ "task_id": "T14",
+ "agent": "haiku",
+ "sample": "s2",
+ "files_labelled": 10,
+ "kotlin_files": 8,
+ "kotlin_loc": 278,
+ "deps": 9,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 55,
+ "build_errors_as_is": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "manifest",
+   "resource_link"
+  ],
+  "first_errors": [
+   "     ERROR: projects/haiku/T14/s2/app/src/main/AndroidManifest.xml:5:5-10:44: AAPT: error: resource style/Theme.App (aka pilot.haikut14s2:style/Theme.App) not found."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.6->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-ktx 2.8.6->2.11.0",
+  "androidx.datastore:datastore-preferences 1.1.1->1.2.1",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0",
+  "com.google.code.gson:gson 2.11.0->2.13.2"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "manifest",
+   "resource_link"
+  ],
+  "first_errors": [
+   "     ERROR: projects/haiku/T14/s2/app/src/main/AndroidManifest.xml:5:5-10:44: AAPT: error: resource style/Theme.App (aka pilot.haikut14s2:style/Theme.App) not found."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "auth/AuthRepository.kt",
+   "line": "35",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "auth/TokenCipher.kt",
+   "line": "47",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "network/ApiClient.kt",
+   "line": "16",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "network/ApiClient.kt",
+   "line": "17",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "network/ApiClient.kt",
+   "line": "18",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 5,
+ "actionable_count": 5,
+ "severity_weighted": 5,
+ "by_category": {
+  "code_smells": 5
+ },
+ "unmapped_rules": []
+}

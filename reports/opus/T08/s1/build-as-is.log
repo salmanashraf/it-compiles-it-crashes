@@ -1,0 +1,17 @@
+
+e: projects/opus/T08/s1/app/src/main/java/com/example/app/MainActivity.kt:21:26 Type 'State<UserSettings>' has no method 'getValue(Nothing?, KProperty0<*>)', so it cannot serve as a delegate.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 9s

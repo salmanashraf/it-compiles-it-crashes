@@ -1,0 +1,314 @@
+{
+ "task_id": "T04",
+ "agent": "opus",
+ "sample": "r1",
+ "files_labelled": 11,
+ "kotlin_files": 5,
+ "kotlin_loc": 443,
+ "deps": 12,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": true,
+ "build_secs": 23,
+ "build_errors_as_is": null,
+ "trivial_fixes": [],
+ "compiles_after_trivial_fixes": true,
+ "lint_ran": true,
+ "issues": [
+  {
+   "tool": "lint",
+   "id": "OldTargetApi",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "16",
+   "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "AndroidGradlePluginVersion",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "gradle-wrapper.properties",
+   "line": "4",
+   "message": "A newer version of Gradle than 9.5.0 is available: 9.9.3",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "41",
+   "message": "A newer version of androidx.compose:compose-bom than 2024.06.00 is available: 2026.11.01",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "42",
+   "message": "A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "43",
+   "message": "A newer version of androidx.activity:activity-compose than 1.9.1 is available: 1.13.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "44",
+   "message": "A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.4 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "45",
+   "message": "A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.4 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "46",
+   "message": "A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.4 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "50",
+   "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.8.1 is available: 1.11.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "51",
+   "message": "A newer version of io.coil-kt:coil-compose than 2.6.0 is available: 2.7.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "54",
+   "message": "A newer version of com.squareup.leakcanary:leakcanary-android than 2.10 is available: 2.14",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/backup_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.backup_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/data_extraction_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.data_extraction_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher_round.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher_round` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/strings.xml",
+   "line": "3",
+   "message": "The resource `R.string.app_name` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/themes.xml",
+   "line": "3",
+   "message": "The resource `R.style.Theme_PilotApp` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "MissingApplicationIcon",
+   "severity": "Warning",
+   "lint_category": "Usability:Icons",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "16",
+   "message": "Should explicitly set `android:icon`, there is no default",
+   "category": "harness"
+  },
+  {
+   "tool": "detekt",
+   "id": "LambdaParameterInRestartableEffect",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "112",
+   "message": "Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior. If restarting the effect is ok, you can add the reference to th",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "LambdaParameterInRestartableEffect",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "111",
+   "message": "Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior. If restarting the effect is ok, you can add the reference to th",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "LambdaParameterInRestartableEffect",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "133",
+   "message": "Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior. If restarting the effect is ok, you can add the reference to th",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "ParameterNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "133",
+   "message": "Lambda parameters in a composable function should be in present tense, not past tense. Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc. See https://mrmans0n.github",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "52",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "107",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "130",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "144",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "163",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "211",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "235",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 18,
+ "detekt_issues": 11,
+ "actionable_count": 4,
+ "severity_weighted": 4,
+ "by_category": {
+  "compose": 4
+ },
+ "unmapped_rules": []
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T15/s1/app/src/main/java/com/example/app/network/NetworkConnectivityObserver.kt">
+	<error line="71" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="82" column="17" severity="warning" message="Function currentStatus has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+</file>
+<file name="projects/opus/T15/s1/app/src/main/java/com/example/app/ui/ConnectivityBanner.kt">
+	<error line="26" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="32" column="66" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="32" column="89" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

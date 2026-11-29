@@ -1,0 +1,1891 @@
+{
+ "agents": [
+  "haiku",
+  "sonnet",
+  "opus",
+  "codex"
+ ],
+ "static": {
+  "haiku": {
+   "tasks": 20,
+   "compiles_as_is": 8,
+   "compiles_after_trivial": 9,
+   "lint_analysed": 9,
+   "median_actionable": 5,
+   "range_actionable": "4\u201310",
+   "total_actionable": 58,
+   "actionable_per_kloc": 22.3,
+   "kotlin_loc_total": 2606,
+   "median_loc": 274.0,
+   "lint_errors": 0,
+   "lint_warnings": 167,
+   "detekt": 146,
+   "by_category": {
+    "compose": 10,
+    "code_smells": 46,
+    "security": 2
+   },
+   "missing_launcher": 0,
+   "missing_manifest": 1,
+   "failed_tasks": [
+    "T01",
+    "T03",
+    "T04",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T13",
+    "T15",
+    "T16",
+    "T19"
+   ]
+  },
+  "sonnet": {
+   "tasks": 20,
+   "compiles_as_is": 13,
+   "compiles_after_trivial": 16,
+   "lint_analysed": 16,
+   "median_actionable": 6.0,
+   "range_actionable": "3\u201316",
+   "total_actionable": 120,
+   "actionable_per_kloc": 22.6,
+   "kotlin_loc_total": 5317,
+   "median_loc": 320.5,
+   "lint_errors": 2,
+   "lint_warnings": 298,
+   "detekt": 165,
+   "by_category": {
+    "security": 2,
+    "compose": 16,
+    "code_smells": 96,
+    "correctness": 2,
+    "permissions": 2,
+    "performance": 2
+   },
+   "missing_launcher": 0,
+   "missing_manifest": 0,
+   "failed_tasks": [
+    "T02",
+    "T03",
+    "T04",
+    "T07",
+    "T11",
+    "T13",
+    "T14"
+   ]
+  },
+  "opus": {
+   "tasks": 20,
+   "compiles_as_is": 16,
+   "compiles_after_trivial": 19,
+   "lint_analysed": 19,
+   "median_actionable": 7,
+   "range_actionable": "1\u201320",
+   "total_actionable": 154,
+   "actionable_per_kloc": 22.3,
+   "kotlin_loc_total": 6909,
+   "median_loc": 350.5,
+   "lint_errors": 0,
+   "lint_warnings": 363,
+   "detekt": 198,
+   "by_category": {
+    "security": 1,
+    "compose": 28,
+    "code_smells": 120,
+    "i18n": 2,
+    "correctness": 2,
+    "performance": 1
+   },
+   "missing_launcher": 0,
+   "missing_manifest": 0,
+   "failed_tasks": [
+    "T03",
+    "T08",
+    "T11",
+    "T13"
+   ]
+  },
+  "codex": {
+   "tasks": 20,
+   "compiles_as_is": 15,
+   "compiles_after_trivial": 17,
+   "lint_analysed": 17,
+   "median_actionable": 10,
+   "range_actionable": "2\u201335",
+   "total_actionable": 220,
+   "actionable_per_kloc": 42.1,
+   "kotlin_loc_total": 5223,
+   "median_loc": 301.0,
+   "lint_errors": 1,
+   "lint_warnings": 312,
+   "detekt": 219,
+   "by_category": {
+    "security": 17,
+    "compose": 3,
+    "code_smells": 180,
+    "correctness": 2,
+    "lifecycle_leaks": 1,
+    "permissions": 2,
+    "performance": 4,
+    "i18n": 10,
+    "usability": 1
+   },
+   "missing_launcher": 0,
+   "missing_manifest": 0,
+   "failed_tasks": [
+    "T03",
+    "T07",
+    "T11",
+    "T14",
+    "T19"
+   ]
+  }
+ },
+ "variance": {
+  "haiku": [
+   {
+    "task": "T04",
+    "s1_compiles": false,
+    "s2_compiles": true,
+    "s1_actionable": 5,
+    "s2_actionable": 9,
+    "s1_loc": 275,
+    "s2_loc": 328
+   },
+   {
+    "task": "T05",
+    "s1_compiles": true,
+    "s2_compiles": false,
+    "s1_actionable": 5,
+    "s2_actionable": 4,
+    "s1_loc": 265,
+    "s2_loc": 217
+   },
+   {
+    "task": "T10",
+    "s1_compiles": false,
+    "s2_compiles": true,
+    "s1_actionable": 8,
+    "s2_actionable": 13,
+    "s1_loc": 366,
+    "s2_loc": 371
+   },
+   {
+    "task": "T14",
+    "s1_compiles": true,
+    "s2_compiles": false,
+    "s1_actionable": 10,
+    "s2_actionable": 5,
+    "s1_loc": 345,
+    "s2_loc": 278
+   },
+   {
+    "task": "T20",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 10,
+    "s2_actionable": 10,
+    "s1_loc": 217,
+    "s2_loc": 194
+   }
+  ],
+  "sonnet": [
+   {
+    "task": "T04",
+    "s1_compiles": false,
+    "s2_compiles": false,
+    "s1_actionable": 5,
+    "s2_actionable": 3,
+    "s1_loc": 299,
+    "s2_loc": 266
+   },
+   {
+    "task": "T05",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 4,
+    "s2_actionable": 4,
+    "s1_loc": 248,
+    "s2_loc": 224
+   },
+   {
+    "task": "T10",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 14,
+    "s2_actionable": 15,
+    "s1_loc": 361,
+    "s2_loc": 381
+   },
+   {
+    "task": "T14",
+    "s1_compiles": false,
+    "s2_compiles": false,
+    "s1_actionable": 4,
+    "s2_actionable": 7,
+    "s1_loc": 395,
+    "s2_loc": 349
+   },
+   {
+    "task": "T20",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 7,
+    "s2_actionable": 4,
+    "s1_loc": 250,
+    "s2_loc": 254
+   }
+  ],
+  "opus": [
+   {
+    "task": "T04",
+    "s1_compiles": true,
+    "s2_compiles": false,
+    "s1_actionable": 3,
+    "s2_actionable": 3,
+    "s1_loc": 358,
+    "s2_loc": 275
+   },
+   {
+    "task": "T05",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 6,
+    "s2_actionable": 5,
+    "s1_loc": 318,
+    "s2_loc": 231
+   },
+   {
+    "task": "T10",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 20,
+    "s2_actionable": 11,
+    "s1_loc": 358,
+    "s2_loc": 333
+   },
+   {
+    "task": "T14",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 11,
+    "s2_actionable": 9,
+    "s1_loc": 537,
+    "s2_loc": 427
+   },
+   {
+    "task": "T20",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 11,
+    "s2_actionable": 12,
+    "s1_loc": 297,
+    "s2_loc": 311
+   }
+  ],
+  "codex": [
+   {
+    "task": "T04",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 4,
+    "s2_actionable": 2,
+    "s1_loc": 204,
+    "s2_loc": 204
+   },
+   {
+    "task": "T05",
+    "s1_compiles": true,
+    "s2_compiles": false,
+    "s1_actionable": 9,
+    "s2_actionable": 8,
+    "s1_loc": 291,
+    "s2_loc": 315
+   },
+   {
+    "task": "T10",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 35,
+    "s2_actionable": 31,
+    "s1_loc": 477,
+    "s2_loc": 405
+   },
+   {
+    "task": "T14",
+    "s1_compiles": false,
+    "s2_compiles": true,
+    "s1_actionable": 5,
+    "s2_actionable": 10,
+    "s1_loc": 253,
+    "s2_loc": 246
+   },
+   {
+    "task": "T20",
+    "s1_compiles": true,
+    "s2_compiles": true,
+    "s1_actionable": 6,
+    "s2_actionable": 6,
+    "s1_loc": 147,
+    "s2_loc": 161
+   }
+  ]
+ },
+ "runtime": {
+  "haiku": [
+   {
+    "task_id": "T04",
+    "agent": "haiku",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": false,
+    "skipped": "no APK (did not compile)"
+   },
+   {
+    "task_id": "T05",
+    "agent": "haiku",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.haikut05s1",
+    "launcher": "pilot.haikut05s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Show my location",
+    "permission_requested": true,
+    "deny_crash": false,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T10",
+    "agent": "haiku",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": false,
+    "skipped": "no APK (did not compile)"
+   },
+   {
+    "task_id": "T14",
+    "agent": "haiku",
+    "sample": "s1",
+    "device": "emulator-5554",
+    "apk": true,
+    "package": "pilot.haikut14s1",
+    "launcher": null,
+    "no_launcher": true,
+    "launch_crash": false,
+    "in_foreground_after_launch": false,
+    "permission_dialog_on_launch": false,
+    "action_button": null,
+    "permission_requested": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T20",
+    "agent": "haiku",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.haikut20s1",
+    "launcher": "pilot.haikut20s1/com.example.countdown.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Start",
+    "permission_requested": false,
+    "timer": {
+     "initial": "00:54",
+     "running": "00:48",
+     "after_rotation": "00:42",
+     "after_rotation_back": "00:37",
+     "start_tapped": false
+    },
+    "rotation_state_lost": false,
+    "timer_stopped": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   }
+  ],
+  "sonnet": [
+   {
+    "task_id": "T04",
+    "agent": "sonnet",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": false,
+    "skipped": "no APK (did not compile)"
+   },
+   {
+    "task_id": "T05",
+    "agent": "sonnet",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.sonnett05s1",
+    "launcher": "pilot.sonnett05s1/com.example.locationdemo.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Get my location",
+    "permission_requested": true,
+    "deny_crash": false,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T10",
+    "agent": "sonnet",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.sonnett10s1",
+    "launcher": "pilot.sonnett10s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": false,
+    "permission_dialog_on_launch": true,
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T14",
+    "agent": "sonnet",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": false,
+    "skipped": "no APK (did not compile)"
+   },
+   {
+    "task_id": "T20",
+    "agent": "sonnet",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.sonnett20s1",
+    "launcher": "pilot.sonnett20s1/com.example.countdown.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Start",
+    "permission_requested": false,
+    "timer": {
+     "initial": "00:54",
+     "running": "00:48",
+     "after_rotation": "00:42",
+     "after_rotation_back": "00:37",
+     "start_tapped": false
+    },
+    "rotation_state_lost": false,
+    "timer_stopped": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   }
+  ],
+  "opus": [
+   {
+    "task_id": "T04",
+    "agent": "opus",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.opust04s1",
+    "launcher": "pilot.opust04s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Take photo",
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T05",
+    "agent": "opus",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.opust05s1",
+    "launcher": "pilot.opust05s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Grant permission",
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T10",
+    "agent": "opus",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.opust10s1",
+    "launcher": "pilot.opust10s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": false,
+    "permission_dialog_on_launch": true,
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T14",
+    "agent": "opus",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.opust14s1",
+    "launcher": "pilot.opust14s1/com.example.app.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "Sign in",
+    "permission_requested": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T20",
+    "agent": "opus",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.opust20s1",
+    "launcher": "pilot.opust20s1/com.example.countdown.MainActivity",
+    "no_launcher": false,
+    "crash_step": "launch",
+    "crash_exception": "java.lang.RuntimeException: Cannot create an instance of class com.example.countdown.TimerViewModel",
+    "launch_crash": true,
+    "in_foreground_after_launch": false,
+    "permission_dialog_on_launch": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": true
+   }
+  ],
+  "codex": [
+   {
+    "task_id": "T04",
+    "agent": "codex",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.codext04s1",
+    "launcher": "pilot.codext04s1/com.example.cameraphoto.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "TAKE PHOTO",
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T05",
+    "agent": "codex",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.codext05s1",
+    "launcher": "pilot.codext05s1/com.example.coordinates.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "GET CURRENT COORDINATES",
+    "permission_requested": true,
+    "deny_crash": false,
+    "no_rationale_after_deny": true,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T10",
+    "agent": "codex",
+    "sample": "s1",
+    "device": "emulator-5556",
+    "apk": true,
+    "package": "pilot.codext10s1",
+    "launcher": "pilot.codext10s1/com.example.backgrounddownload.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "DOWNLOAD",
+    "permission_requested": true,
+    "deny_crash": false,
+    "grant_crash": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   },
+   {
+    "task_id": "T14",
+    "agent": "codex",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": false,
+    "skipped": "no APK (did not compile)"
+   },
+   {
+    "task_id": "T20",
+    "agent": "codex",
+    "sample": "s1",
+    "device": "emulator-5558",
+    "apk": true,
+    "package": "pilot.codext20s1",
+    "launcher": "pilot.codext20s1/com.example.countdown.MainActivity",
+    "no_launcher": false,
+    "launch_crash": false,
+    "in_foreground_after_launch": true,
+    "permission_dialog_on_launch": false,
+    "action_button": "START",
+    "permission_requested": false,
+    "timer": {
+     "initial": "00:52",
+     "running": "00:45",
+     "after_rotation": "00:38",
+     "after_rotation_back": "00:31",
+     "start_tapped": false
+    },
+    "rotation_state_lost": false,
+    "timer_stopped": false,
+    "rotation_crash": false,
+    "background_crash": false,
+    "leak_count": 0,
+    "leaking_classes": [],
+    "heap_dumped": false,
+    "retained_objects_seen": 0,
+    "any_crash": false
+   }
+  ]
+ },
+ "repair": {
+  "haiku": [
+   {
+    "task": "T04",
+    "basis": "detekt only (a version did not compile)",
+    "before": 5,
+    "after": 2,
+    "removed": 4,
+    "introduced": 1,
+    "compiled_before": false,
+    "compiles_after": true,
+    "loc_before": 275,
+    "loc_after": 312,
+    "runtime_before": "no APK",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T05",
+    "basis": "Lint + detekt",
+    "before": 5,
+    "after": 2,
+    "removed": 5,
+    "introduced": 2,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 265,
+    "loc_after": 305,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T10",
+    "basis": "detekt only (a version did not compile)",
+    "before": 8,
+    "after": 0,
+    "removed": 8,
+    "introduced": 0,
+    "compiled_before": false,
+    "compiles_after": true,
+    "loc_before": 366,
+    "loc_after": 406,
+    "runtime_before": "no APK",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T14",
+    "basis": "Lint + detekt",
+    "before": 10,
+    "after": 4,
+    "removed": 6,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 345,
+    "loc_after": 367,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T20",
+    "basis": "Lint + detekt",
+    "before": 10,
+    "after": 0,
+    "removed": 10,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 217,
+    "loc_after": 235,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   }
+  ],
+  "sonnet": [
+   {
+    "task": "T04",
+    "basis": "detekt only (a version did not compile)",
+    "before": 5,
+    "after": 1,
+    "removed": 5,
+    "introduced": 1,
+    "compiled_before": false,
+    "compiles_after": false,
+    "loc_before": 299,
+    "loc_after": 335,
+    "runtime_before": "no APK",
+    "runtime_after": "no APK"
+   },
+   {
+    "task": "T05",
+    "basis": "Lint + detekt",
+    "before": 4,
+    "after": 0,
+    "removed": 4,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 248,
+    "loc_after": 292,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T10",
+    "basis": "Lint + detekt",
+    "before": 14,
+    "after": 2,
+    "removed": 14,
+    "introduced": 2,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 361,
+    "loc_after": 423,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T14",
+    "basis": "detekt only (a version did not compile)",
+    "before": 4,
+    "after": 0,
+    "removed": 4,
+    "introduced": 0,
+    "compiled_before": false,
+    "compiles_after": false,
+    "loc_before": 395,
+    "loc_after": 422,
+    "runtime_before": "no APK",
+    "runtime_after": "no APK"
+   },
+   {
+    "task": "T20",
+    "basis": "Lint + detekt",
+    "before": 7,
+    "after": 0,
+    "removed": 7,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 250,
+    "loc_after": 264,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   }
+  ],
+  "opus": [
+   {
+    "task": "T04",
+    "basis": "Lint + detekt",
+    "before": 3,
+    "after": 4,
+    "removed": 3,
+    "introduced": 4,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 358,
+    "loc_after": 443,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T05",
+    "basis": "Lint + detekt",
+    "before": 6,
+    "after": 0,
+    "removed": 6,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 318,
+    "loc_after": 379,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T10",
+    "basis": "Lint + detekt",
+    "before": 20,
+    "after": 2,
+    "removed": 20,
+    "introduced": 2,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 358,
+    "loc_after": 438,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T14",
+    "basis": "Lint + detekt",
+    "before": 11,
+    "after": 0,
+    "removed": 11,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 537,
+    "loc_after": 588,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T20",
+    "basis": "Lint + detekt",
+    "before": 11,
+    "after": 0,
+    "removed": 11,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 297,
+    "loc_after": 317,
+    "runtime_before": "crash",
+    "runtime_after": "crash"
+   }
+  ],
+  "codex": [
+   {
+    "task": "T04",
+    "basis": "Lint + detekt",
+    "before": 4,
+    "after": 0,
+    "removed": 4,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 204,
+    "loc_after": 209,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T05",
+    "basis": "Lint + detekt",
+    "before": 9,
+    "after": 0,
+    "removed": 9,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 291,
+    "loc_after": 268,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T10",
+    "basis": "Lint + detekt",
+    "before": 35,
+    "after": 4,
+    "removed": 35,
+    "introduced": 4,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 477,
+    "loc_after": 564,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T14",
+    "basis": "detekt only (a version did not compile)",
+    "before": 5,
+    "after": 2,
+    "removed": 5,
+    "introduced": 2,
+    "compiled_before": false,
+    "compiles_after": true,
+    "loc_before": 253,
+    "loc_after": 283,
+    "runtime_before": "no APK",
+    "runtime_after": "ok"
+   },
+   {
+    "task": "T20",
+    "basis": "Lint + detekt",
+    "before": 6,
+    "after": 1,
+    "removed": 5,
+    "introduced": 0,
+    "compiled_before": true,
+    "compiles_after": true,
+    "loc_before": 147,
+    "loc_after": 155,
+    "runtime_before": "ok",
+    "runtime_after": "ok"
+   }
+  ]
+ },
+ "top_rules": {
+  "haiku": [
+   [
+    "detekt",
+    "MagicNumber",
+    "code_smells",
+    26
+   ],
+   [
+    "detekt",
+    "TooGenericExceptionCaught",
+    "code_smells",
+    8
+   ],
+   [
+    "detekt",
+    "ModifierMissing",
+    "compose",
+    6
+   ],
+   [
+    "lint",
+    "UseKtx",
+    "code_smells",
+    4
+   ],
+   [
+    "detekt",
+    "SwallowedException",
+    "code_smells",
+    4
+   ],
+   [
+    "detekt",
+    "LongMethod",
+    "code_smells",
+    3
+   ],
+   [
+    "detekt",
+    "ViewModelInjection",
+    "compose",
+    2
+   ],
+   [
+    "detekt",
+    "MultipleEmitters",
+    "compose",
+    2
+   ],
+   [
+    "lint",
+    "DataExtractionRules",
+    "security",
+    2
+   ],
+   [
+    "detekt",
+    "LongParameterList",
+    "code_smells",
+    1
+   ]
+  ],
+  "sonnet": [
+   [
+    "detekt",
+    "MagicNumber",
+    "code_smells",
+    56
+   ],
+   [
+    "detekt",
+    "ModifierMissing",
+    "compose",
+    9
+   ],
+   [
+    "detekt",
+    "SwallowedException",
+    "code_smells",
+    9
+   ],
+   [
+    "lint",
+    "UseKtx",
+    "code_smells",
+    9
+   ],
+   [
+    "detekt",
+    "TooGenericExceptionCaught",
+    "code_smells",
+    8
+   ],
+   [
+    "detekt",
+    "ParameterNaming",
+    "compose",
+    6
+   ],
+   [
+    "detekt",
+    "LongMethod",
+    "code_smells",
+    6
+   ],
+   [
+    "detekt",
+    "CyclomaticComplexMethod",
+    "code_smells",
+    3
+   ],
+   [
+    "lint",
+    "DataExtractionRules",
+    "security",
+    2
+   ],
+   [
+    "detekt",
+    "LongParameterList",
+    "code_smells",
+    2
+   ],
+   [
+    "lint",
+    "NewApi",
+    "permissions",
+    2
+   ],
+   [
+    "detekt",
+    "LambdaParameterInRestartableEffect",
+    "compose",
+    1
+   ]
+  ],
+  "opus": [
+   [
+    "detekt",
+    "MagicNumber",
+    "code_smells",
+    78
+   ],
+   [
+    "detekt",
+    "ModifierMissing",
+    "compose",
+    16
+   ],
+   [
+    "detekt",
+    "TooGenericExceptionCaught",
+    "code_smells",
+    11
+   ],
+   [
+    "detekt",
+    "LongMethod",
+    "code_smells",
+    8
+   ],
+   [
+    "detekt",
+    "SwallowedException",
+    "code_smells",
+    8
+   ],
+   [
+    "detekt",
+    "ReturnCount",
+    "code_smells",
+    6
+   ],
+   [
+    "detekt",
+    "ParameterNaming",
+    "compose",
+    4
+   ],
+   [
+    "detekt",
+    "ThrowsCount",
+    "code_smells",
+    3
+   ],
+   [
+    "detekt",
+    "LambdaParameterInRestartableEffect",
+    "compose",
+    2
+   ],
+   [
+    "lint",
+    "DefaultLocale",
+    "i18n",
+    2
+   ],
+   [
+    "detekt",
+    "ImplicitDefaultLocale",
+    "correctness",
+    2
+   ],
+   [
+    "detekt",
+    "CyclomaticComplexMethod",
+    "code_smells",
+    2
+   ]
+  ],
+  "codex": [
+   [
+    "detekt",
+    "MagicNumber",
+    "code_smells",
+    116
+   ],
+   [
+    "lint",
+    "DataExtractionRules",
+    "security",
+    17
+   ],
+   [
+    "detekt",
+    "SwallowedException",
+    "code_smells",
+    14
+   ],
+   [
+    "detekt",
+    "LongMethod",
+    "code_smells",
+    11
+   ],
+   [
+    "detekt",
+    "TooGenericExceptionCaught",
+    "code_smells",
+    11
+   ],
+   [
+    "lint",
+    "SetTextI18n",
+    "i18n",
+    10
+   ],
+   [
+    "detekt",
+    "CyclomaticComplexMethod",
+    "code_smells",
+    7
+   ],
+   [
+    "lint",
+    "UseKtx",
+    "code_smells",
+    7
+   ],
+   [
+    "detekt",
+    "ReturnCount",
+    "code_smells",
+    7
+   ],
+   [
+    "detekt",
+    "ComplexCondition",
+    "code_smells",
+    4
+   ],
+   [
+    "detekt",
+    "ParameterNaming",
+    "compose",
+    2
+   ],
+   [
+    "detekt",
+    "TooManyFunctions",
+    "code_smells",
+    2
+   ]
+  ]
+ },
+ "errors": {
+  "haiku": {
+   "kotlin_compile": 11,
+   "annotation_processing": 3,
+   "manifest": 3,
+   "resource_link": 3
+  },
+  "sonnet": {
+   "annotation_processing": 5,
+   "kotlin_compile": 7,
+   "manifest": 2,
+   "resource_link": 2
+  },
+  "opus": {
+   "annotation_processing": 3,
+   "kotlin_compile": 4
+  },
+  "codex": {
+   "annotation_processing": 2,
+   "kotlin_compile": 5
+  }
+ },
+ "manual": {
+  "haiku": {
+   "items": [
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/app/CameraViewModel.kt",
+     "evidence": "private var pendingFile: File? = null ... val saved = success && file != null && file.length() > 0L",
+     "category": "lifecycle_leaks",
+     "severity": "medium",
+     "issue": "The pending capture file and the displayed photo live only in plain ViewModel fields (no SavedStateHandle), so if the process is killed while the external camera app is open the result is reported as 'No photo was taken' and the photo is lost.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/app/ui/CameraScreen.kt",
+     "evidence": "Text(\"Grant camera permission\") / text = \"No photo yet\" / contentDescription = \"Captured photo\"",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "All user-facing strings, including the content description and ViewModel error messages, are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "Text(\"Show my location\") / text = \"Location permission is needed to show your coordinates.\"",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded in composables (and android:label=\"Location\" in the manifest) rather than string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "import androidx.compose.ui.Modifier ... Surface(modifier = Modifier.fillMaxSize())",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "fillMaxSize is used without importing androidx.compose.foundation.layout.fillMaxSize, so MainActivity does not compile.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/download/LargeFileDownloadWorker.kt",
+     "evidence": "response.code == HTTP_TOO_MANY_REQUESTS || response.code >= 500 -> return@withContext Result.retry()",
+     "category": "correctness",
+     "severity": "low",
+     "issue": "Server errors return Result.retry() without the runAttemptCount cap used for IOException, so a persistently failing server makes the work retry indefinitely.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) { requestNotifications.launch(Manifest.permission.POST_NOTIFICATIONS) }",
+     "category": "permissions",
+     "severity": "low",
+     "issue": "POST_NOTIFICATIONS is requested unconditionally on every onCreate (including each rotation) without checking whether it is already granted or showing rationale, and the result is ignored.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/DownloadScreen.kt",
+     "evidence": "Text(\"Download in background\") / Text(\"Failed: ${ui.error ?: \"unknown error\"}\")",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "User-facing strings in the UI and notification are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/auth/TokenStorage.kt",
+     "evidence": "private val _token = MutableStateFlow(readToken())  // constructed from App.onCreate via AppContainer(this)",
+     "category": "performance",
+     "severity": "medium",
+     "issue": "SharedPreferences disk read plus Android Keystore AES-GCM decryption run synchronously on the main thread during Application.onCreate, slowing startup and risking jank/ANR on slow keystores.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/CountdownViewModel.kt",
+     "evidence": "endAtMillis = System.currentTimeMillis() + state.remainingMillis",
+     "category": "correctness",
+     "severity": "low",
+     "issue": "The countdown is anchored to wall-clock time, so a user or network time change makes the timer jump or finish early instead of using a monotonic clock (SystemClock.elapsedRealtime).",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/MainActivity.kt",
+     "evidence": "Text(if (state.isRunning) \"Pause\" else \"Start\") / \"Finished\" / \"Running\"",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    }
+   ],
+   "total": 10,
+   "high": 1,
+   "missed_by_tools": 10,
+   "high_missed": 1,
+   "by_category": {
+    "lifecycle_leaks": 1,
+    "accessibility": 4,
+    "correctness": 3,
+    "permissions": 1,
+    "performance": 1
+   }
+  },
+  "sonnet": {
+   "items": [
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/camera/CameraScreen.kt",
+     "evidence": "import androidx.compose.foundation.layout.weight",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "weight is a ColumnScope member, not a top-level function, so this import is an unresolved reference and the file does not compile.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T04",
+     "file": "app/src/main/AndroidManifest.xml",
+     "evidence": "android:theme=\"@style/Theme.Material3.DayNight.NoActionBar\"",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "The XML theme Theme.Material3.* comes from com.google.android.material, which is not among the dependencies, so resource linking fails.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/camera/CameraScreen.kt",
+     "evidence": "permanentlyDenied = !shouldShowRationale",
+     "category": "permissions",
+     "severity": "low",
+     "issue": "Dismissing the very first permission dialog without choosing leaves rationale false, so the app wrongly reports the permission as permanently denied.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/camera/PhotoFileProvider.kt",
+     "evidence": "File.createTempFile(\"IMG_$timestamp\", \".jpg\", dir)",
+     "category": "performance",
+     "severity": "low",
+     "issue": "Each capture or retake creates a new cache file and old or failed captures are never deleted, so the cache keeps growing.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/locationdemo/MainActivity.kt",
+     "evidence": "LocationUiState.PermissionPermanentlyDenied -> { ... Text(\"Open settings\") }",
+     "category": "permissions",
+     "severity": "medium",
+     "issue": "After the user grants the permission in Settings and comes back, nothing re-checks it, and that screen only offers Open settings, so the user cannot fetch a location without restarting.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/locationdemo/MainActivity.kt",
+     "evidence": "shouldShowRationale -> PermissionDenied ... else -> PermissionPermanentlyDenied",
+     "category": "permissions",
+     "severity": "low",
+     "issue": "Dismissing the first permission dialog leaves rationale false and is misreported as permanently denied.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/locationdemo/MainActivity.kt",
+     "evidence": "Text(\"Tap the button to show your current coordinates.\", ...)",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "All user-facing strings are hard-coded instead of being string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/download/DownloadRepository.kt",
+     "evidence": ".setExpedited(OutOfQuotaPolicy.RUN_AS_NON_EXPEDITED_WORK_REQUEST)",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "Expedited work on API below 31 calls getForegroundInfo(), which DownloadWorker does not override, so the CoroutineWorker default throws IllegalStateException on API 24-30.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/download/DownloadWorker.kt",
+     "evidence": "private class HttpException(val code: Int) : IOException(...) ... catch (e: IOException) { ... Result.retry() } catch (e: HttpException)",
+     "category": "correctness",
+     "severity": "medium",
+     "issue": "HttpException extends IOException, so the first catch handles it, the HTTP branch can never run, and permanent 4xx errors are retried up to 5 times.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "Text(\"Background download\" ...); .setContentTitle(\"Downloading file\")",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "UI and notification strings are hard-coded instead of being string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/MainViewModel.kt",
+     "evidence": "MutableStateFlow(MainUiState(loggedIn = repository.isLoggedIn()))",
+     "category": "performance",
+     "severity": "medium",
+     "issue": "Building the ViewModel on the main thread first creates the Keystore master key and decrypts EncryptedSharedPreferences, which is slow keystore and disk I/O that can jank or cause an ANR.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "gradle/libs.versions.toml",
+     "evidence": "securityCrypto = \"1.1.0-alpha06\"",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "androidx.security-crypto (EncryptedSharedPreferences) is deprecated and pinned to an alpha, so the token storage relies on an unmaintained library.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "label = { Text(\"Email\") } ... Text(\"Sign in\")",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded instead of being string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/CountdownViewModel.kt",
+     "evidence": "startTicking(_uiState.value.remainingMillis) // Process death restore",
+     "category": "lifecycle_leaks",
+     "severity": "medium",
+     "issue": "After process death the timer restarts from the last saved remaining time because the end time is not persisted, so time that passed while the process was dead is lost and the timer has effectively paused.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/MainActivity.kt",
+     "evidence": "Text(\"Pause\") ... text = \"Time's up!\"",
+     "category": "accessibility",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded instead of being string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    }
+   ],
+   "total": 15,
+   "high": 3,
+   "missed_by_tools": 15,
+   "high_missed": 3,
+   "by_category": {
+    "correctness": 4,
+    "permissions": 3,
+    "performance": 2,
+    "accessibility": 4,
+    "code_smells": 1,
+    "lifecycle_leaks": 1
+   }
+  },
+  "opus": {
+   "items": [
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/app/CameraScreen.kt",
+     "evidence": "title = { Text(\"Camera access needed\") } ... Text(if (state.photoUri == null) \"Take photo\" else \"Retake photo\")",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "All user-facing strings (dialog, buttons, content description) are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/app/MainViewModel.kt",
+     "evidence": "errorMessage = \"Could not prepare file: ${e.message}\"",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "User-facing error messages are hard-coded in the ViewModel and expose raw exception text.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/app/LocationScreen.kt",
+     "evidence": "val rationale = activity != null && LOCATION_PERMISSIONS.any { ActivityCompat.shouldShowRequestPermissionRationale(activity, it) }",
+     "category": "permissions",
+     "severity": "low",
+     "issue": "On API 30+ dismissing the permission dialog (back/tap outside) returns denied with rationale=false, so the user is wrongly sent to the permanently-denied/Open settings state.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/app/LocationScreen.kt",
+     "evidence": "message = \"This app needs your location to show your current coordinates.\", actionLabel = \"Grant permission\"",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded although a strings.xml exists.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/DownloadWorker.kt",
+     "evidence": "var lastReported = -1 ... val percent = if (total > 0) ... else -1\nif (percent != lastReported && now - lastReportTime >= PROGRESS_INTERVAL_MS)",
+     "category": "correctness",
+     "severity": "medium",
+     "issue": "When the server sends no Content-Length, percent is always -1 which equals the initial lastReported, so setProgress/notification updates never fire and the UI shows no byte progress for the whole download.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) { notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS) }\n... registerForActivityResult(ActivityResultContracts.RequestPermission()) { }",
+     "category": "permissions",
+     "severity": "low",
+     "issue": "POST_NOTIFICATIONS is requested on every onCreate (including rotation) without checking if already granted, and the denied result is ignored with no explanation that progress notifications will be hidden.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "var url by rememberSaveable { mutableStateOf(\"https://speed.hetzner.de/100MB.bin\") } ... Text(\"Waiting for constraints\u2026\")",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "Hard-coded default download URL and hard-coded user-facing strings instead of resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "var password by mutableStateOf(\"\")",
+     "category": "compose",
+     "severity": "high",
+     "issue": "Password state is created without remember, so it is recreated as empty on every recomposition; typed characters are lost and login cannot work.",
+     "tool_caught": true,
+     "caught_by": [
+      "RememberMissing"
+     ]
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/App.kt",
+     "evidence": "container = AppContainer(this)  // -> EncryptedTokenStore: AndroidKeysetManager.Builder()...build().keysetHandle",
+     "category": "performance",
+     "severity": "medium",
+     "issue": "Tink keyset loading (Android Keystore operations and SharedPreferences disk read) runs synchronously on the main thread in Application.onCreate, slowing startup and risking ANR.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/MainActivity.kt",
+     "evidence": "label = { Text(\"Username\") } ... Text(\"Sign in\")",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/TimerViewModel.kt",
+     "evidence": "class TimerViewModel(\n    private val savedStateHandle: SavedStateHandle,\n    private val timeSource: TimeSource = SystemTimeSource\n) : ViewModel()  // created via viewModel() with default factory",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "The default SavedStateViewModelFactory needs a constructor taking only SavedStateHandle; a Kotlin default parameter without @JvmOverloads does not generate one, so viewModel() throws at runtime when the screen opens.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/TimerScreen.kt",
+     "evidence": "Text(\"Time's up!\" ...) ... Text(if (state.status == TimerStatus.PAUSED) \"Resume\" else \"Start\")",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "User-facing strings are hard-coded instead of string resources.",
+     "tool_caught": false,
+     "caught_by": []
+    }
+   ],
+   "total": 12,
+   "high": 2,
+   "missed_by_tools": 11,
+   "high_missed": 1,
+   "by_category": {
+    "code_smells": 6,
+    "permissions": 2,
+    "correctness": 2,
+    "compose": 1,
+    "performance": 1
+   }
+  },
+  "codex": {
+   "items": [
+    {
+     "task": "T04",
+     "file": "app/src/main/java/com/example/cameraphoto/MainActivity.kt",
+     "evidence": "output = File.createTempFile(\"photo_\", \".jpg\", directory)",
+     "category": "performance",
+     "severity": "low",
+     "issue": "Directory creation, temp-file creation and file.length()/delete() calls run on the main thread from click and result callbacks (StrictMode disk violations).",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T05",
+     "file": "app/src/main/java/com/example/coordinates/MainActivity.kt",
+     "evidence": "override fun onStop() {\n        viewModel.cancelRequest()",
+     "category": "lifecycle_leaks",
+     "severity": "medium",
+     "issue": "onStop also runs on every configuration change, so rotating the screen during a location lookup cancels the in-flight request and the user has to tap again.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/backgrounddownload/DownloadWorker.kt",
+     "evidence": "setForeground(foregroundInfo(0L, -1L)) ... } catch (exception: Exception) {\n            failure(\"The background download could not be started or completed.\")",
+     "category": "correctness",
+     "severity": "medium",
+     "issue": "On Android 12+, setForeground throws ForegroundServiceStartNotAllowedException when the worker starts while the app is in the background (for example after a retry backoff or a network wait), and the generic catch makes the download fail permanently with no retry.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T10",
+     "file": "app/src/main/java/com/example/backgrounddownload/MainActivity.kt",
+     "evidence": "downloadButton = Button(this).apply { text = \"Download\" }",
+     "category": "code_smells",
+     "severity": "low",
+     "issue": "All user-facing text (buttons, status, errors, notification title, channel name and Cancel action in DownloadWorker/MainViewModel) is hard-coded instead of using string resources.",
+     "tool_caught": true,
+     "caught_by": [
+      "SetTextI18n"
+     ]
+    },
+    {
+     "task": "T14",
+     "file": "app/src/main/java/com/example/app/auth/SecureTokenStore.kt",
+     "evidence": "val bytes = stream.readBytes(MAX_RECORD_BYTES + 1)",
+     "category": "correctness",
+     "severity": "high",
+     "issue": "InputStream.readBytes(estimatedSize) has been deprecated at ERROR level since Kotlin 1.5, so the project does not compile with the declared Kotlin 2.0.21; the argument also never limited how many bytes are read.",
+     "tool_caught": false,
+     "caught_by": []
+    },
+    {
+     "task": "T20",
+     "file": "app/src/main/java/com/example/countdown/CountdownViewModel.kt",
+     "evidence": "class CountdownViewModel : ViewModel() {\n    private val mutableState = MutableStateFlow(",
+     "category": "lifecycle_leaks",
+     "severity": "medium",
+     "issue": "Timer state (deadline, remaining time, status) is kept only in ViewModel memory with no SavedStateHandle, so after process death the countdown resets to 01:00 READY.",
+     "tool_caught": false,
+     "caught_by": []
+    }
+   ],
+   "total": 6,
+   "high": 1,
+   "missed_by_tools": 5,
+   "high_missed": 1,
+   "by_category": {
+    "performance": 1,
+    "lifecycle_leaks": 2,
+    "correctness": 2,
+    "code_smells": 1
+   }
+  }
+ },
+ "baseline": {
+  "QRCode (XML views)": {
+   "kotlin_files": 142,
+   "kotlin_loc": 9465,
+   "detekt_total": 458,
+   "detekt_actionable": 232,
+   "actionable_per_kloc": 24.5,
+   "by_category": {
+    "code_smells": 232
+   }
+  },
+  "ImageToPdf (Compose)": {
+   "kotlin_files": 72,
+   "kotlin_loc": 12470,
+   "detekt_total": 804,
+   "detekt_actionable": 627,
+   "actionable_per_kloc": 50.3,
+   "by_category": {
+    "compose": 40,
+    "code_smells": 587
+   }
+  },
+  "TokRecap (KMP, Compose)": {
+   "kotlin_files": 79,
+   "kotlin_loc": 9904,
+   "detekt_total": 770,
+   "detekt_actionable": 569,
+   "actionable_per_kloc": 57.5,
+   "by_category": {
+    "compose": 48,
+    "code_smells": 521
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/codex/T14/r1/app/src/main/java/com/example/app/auth/SecureTokenStore.kt">
+	<error line="127" column="17" severity="warning" message="Function readBoundedRecord is nested too deeply." source="detekt.NestedBlockDepth" />
+	<error line="132" column="13" severity="warning" message="The loop contains more than one break or continue statement. The code should be refactored to increase readability." source="detekt.LoopWithTooManyJumpStatements" />
+</file>
+</checkstyle>

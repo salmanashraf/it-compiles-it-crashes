@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T19/s1/app/src/main/java/com/example/qrscanner/CameraPreview.kt">
+	<error line="24" column="5" severity="warning" message="Lambda parameters in a @Composable that are for events (e.g. onClick, onChange, etc) and are required (they don&apos;t have a default value) should not be used as the trailing parameter.
+Composable functions that emit content usually reserve the trailing lambda syntax for the content slot, and that can lead to an assumption that other composables can be used in that lambda.
+See https://mrmans0n.github.io/compose-rules/rules/#avoid-using-the-trailing-lambda-for-event-lambdas-in-ui-composables for more information." source="detekt.LambdaParameterEventTrailing" />
+	<error line="23" column="5" severity="warning" message="Lambda parameters in a composable function should be in present tense, not past tense.
+Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc.
+See https://mrmans0n.github.io/compose-rules/rules/#naming-parameters-properly for more information." source="detekt.ParameterNaming" />
+	<error line="21" column="5" severity="warning" message="Parameters in a composable function should be ordered following this pattern: params without defaults, modifiers, params with defaults and optionally, a trailing function that might not have a default param.
+Current params are: [modifier: Modifier = Modifier, onQrCodeDetected: (String) -&gt; Unit, onError: (Throwable) -&gt; Unit] but could be [onQrCodeDetected: (String) -&gt; Unit, modifier: Modifier = Modifier, onError: (Throwable) -&gt; Unit].
+See https://mrmans0n.github.io/compose-rules/rules/#ordering-composable-parameters-properly for more information." source="detekt.ComposableParamOrder" />
+	<error line="69" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="21" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/opus/T19/s1/app/src/main/java/com/example/qrscanner/ScannerScreen.kt">
+	<error line="135" column="5" severity="warning" message="Lambda parameters in a @Composable that are for events (e.g. onClick, onChange, etc) and are required (they don&apos;t have a default value) should not be used as the trailing parameter.
+Composable functions that emit content usually reserve the trailing lambda syntax for the content slot, and that can lead to an assumption that other composables can be used in that lambda.
+See https://mrmans0n.github.io/compose-rules/rules/#avoid-using-the-trailing-lambda-for-event-lambdas-in-ui-composables for more information." source="detekt.LambdaParameterEventTrailing" />
+	<error line="39" column="5" severity="warning" message="This @Composable function emits content but doesn&apos;t have a modifier parameter.
+See https://mrmans0n.github.io/compose-rules/rules/#when-should-i-expose-modifier-parameters for more information." source="detekt.ModifierMissing" />
+	<error line="130" column="13" severity="warning" message="Parameters in a composable function should be ordered following this pattern: params without defaults, modifiers, params with defaults and optionally, a trailing function that might not have a default param.
+Current params are: [value: String, modifier: Modifier = Modifier, onCopy: () -&gt; Unit, onOpen: () -&gt; Unit, onScanAgain: () -&gt; Unit] but could be [value: String, onCopy: () -&gt; Unit, onOpen: () -&gt; Unit, modifier: Modifier = Modifier, onScanAgain: () -&gt; Unit].
+See https://mrmans0n.github.io/compose-rules/rules/#ordering-composable-parameters-properly for more information." source="detekt.ComposableParamOrder" />
+	<error line="39" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="101" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="130" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+</checkstyle>

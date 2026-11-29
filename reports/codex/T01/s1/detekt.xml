@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/codex/T01/s1/app/src/main/java/com/example/login/MainActivity.kt">
+	<error line="81" column="5" severity="warning" message="Lambda parameters in a composable function should be in present tense, not past tense.
+Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc.
+See https://mrmans0n.github.io/compose-rules/rules/#naming-parameters-properly for more information." source="detekt.ParameterNaming" />
+	<error line="82" column="5" severity="warning" message="Lambda parameters in a composable function should be in present tense, not past tense.
+Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc.
+See https://mrmans0n.github.io/compose-rules/rules/#naming-parameters-properly for more information." source="detekt.ParameterNaming" />
+	<error line="79" column="13" severity="warning" message="The function LoginScreen is too long (121). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="79" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/codex/T01/s1/app/src/main/java/com/example/login/LoginViewModel.kt">
+	<error line="44" column="9" severity="warning" message="The function submit appears to be too complex based on Cyclomatic Complexity (complexity: 21). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="94" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="94" column="22" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+	<error line="51" column="28" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="58" column="39" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/codex/T01/s1/app/src/main/java/com/example/login/AuthRepository.kt">
+	<error line="72" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="70" column="18" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+	<error line="72" column="18" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+	<error line="65" column="21" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="65" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="66" column="21" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="81" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="82" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="83" column="27" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="84" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

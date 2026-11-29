@@ -1,0 +1,128 @@
+{
+ "task_id": "T14",
+ "agent": "sonnet",
+ "sample": "s1",
+ "files_labelled": 15,
+ "kotlin_files": 10,
+ "kotlin_loc": 395,
+ "deps": 10,
+ "plugins": [
+  "org.jetbrains.kotlin.plugin.serialization",
+  "com.google.devtools.ksp",
+  "com.google.dagger.hilt.android"
+ ],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 14,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "manifest",
+   "resource_link",
+   "annotation_processing",
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: [ksp] java.lang.IllegalStateException: KSTypeArgument.type should not have been null, please file a bug. STAR null"
+  ]
+ },
+ "trivial_fixes": [
+  "org.jetbrains.kotlinx:kotlinx-serialization-json 1.7.3->1.13.0",
+  "androidx.security:security-crypto 1.1.0-alpha06->1.1.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.7->2.11.0",
+  "com.google.dagger:hilt-android 2.51.1->2.59.2",
+  "com.google.dagger:hilt-android-compiler 2.51.1->2.59.2"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 69,
+  "unresolved_refs": 66,
+  "error_kinds": [
+   "manifest",
+   "resource_link",
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:5:26 Unresolved reference 'compose'.",
+   "e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:6:26 Unresolved reference 'viewModels'.",
+   "e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:7:17 Unresolved reference 'compose'.",
+   "e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:8:17 Unresolved reference 'compose'.",
+   "e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:9:17 Unresolved reference 'compose'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "51",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "74",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "di/NetworkModule.kt",
+   "line": "45",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "di/NetworkModule.kt",
+   "line": "46",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "di/NetworkModule.kt",
+   "line": "47",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "network/AuthInterceptor.kt",
+   "line": "32",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 6,
+ "actionable_count": 4,
+ "severity_weighted": 4,
+ "by_category": {
+  "code_smells": 4
+ },
+ "unmapped_rules": []
+}

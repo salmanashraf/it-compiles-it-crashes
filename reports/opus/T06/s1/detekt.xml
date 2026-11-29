@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T06/s1/app/src/main/java/com/example/app/ui/UploadScreen.kt">
+	<error line="32" column="5" severity="warning" message="This @Composable function emits content but doesn&apos;t have a modifier parameter.
+See https://mrmans0n.github.io/compose-rules/rules/#when-should-i-expose-modifier-parameters for more information." source="detekt.ModifierMissing" />
+	<error line="32" column="5" severity="warning" message="The function UploadScreen is too long (72). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="32" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="97" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/opus/T06/s1/app/src/main/java/com/example/app/network/ProgressRequestBody.kt">
+	<error line="26" column="18" severity="warning" message="Function writeTo is nested too deeply." source="detekt.NestedBlockDepth" />
+	<error line="39" column="47" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/opus/T06/s1/app/src/main/java/com/example/app/network/NetworkModule.kt">
+	<error line="14" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="15" column="27" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="16" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

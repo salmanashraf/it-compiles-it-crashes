@@ -1,0 +1,108 @@
+{
+ "task_id": "T04",
+ "agent": "sonnet",
+ "sample": "r1",
+ "files_labelled": 10,
+ "kotlin_files": 5,
+ "kotlin_loc": 335,
+ "deps": 10,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.camera",
+ "compiles_as_is": false,
+ "build_secs": 29,
+ "build_errors_as_is": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "manifest",
+   "resource_link"
+  ],
+  "first_errors": [
+   "     ERROR: projects/sonnet/T04/r1/app/src/main/AndroidManifest.xml:10:5-34:19: AAPT: error: resource style/Theme.Material3.DayNight.NoActionBar (aka pilot.sonnett04r1:style/Theme.Material3.DayNight.NoActionBar) not found."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.lifecycle:lifecycle-runtime-ktx 2.8.5->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.5->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.5->2.11.0",
+  "androidx.activity:activity-compose 1.9.2->1.13.0",
+  "androidx.compose:compose-bom 2024.09.00->2026.06.01"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "manifest",
+   "resource_link"
+  ],
+  "first_errors": [
+   "     ERROR: projects/sonnet/T04/r1/app/src/main/AndroidManifest.xml:10:5-34:19: AAPT: error: resource style/Theme.Material3.DayNight.NoActionBar (aka pilot.sonnett04r1:style/Theme.Material3.DayNight.NoActionBar) not found."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "ParameterNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/camera/CameraScreen.kt",
+   "line": "84",
+   "message": "Lambda parameters in a composable function should be in present tense, not past tense. Examples: `onClick` and not `onClicked`, `onTextChange` and not `onTextChanged`, etc. See https://mrmans0n.github",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/camera/CameraScreen.kt",
+   "line": "49",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/camera/CameraScreen.kt",
+   "line": "82",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/camera/CameraScreen.kt",
+   "line": "116",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/camera/CameraScreen.kt",
+   "line": "197",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 5,
+ "actionable_count": 1,
+ "severity_weighted": 1,
+ "by_category": {
+  "compose": 1
+ },
+ "unmapped_rules": []
+}

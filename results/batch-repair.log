@@ -1,0 +1,15 @@
+haiku/T04/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'code_smells': 2}
+haiku/T10/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+haiku/T05/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'compose': 2}
+haiku/T14/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+haiku/T20/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+sonnet/T05/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+sonnet/T04/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=1 cats={'compose': 1}
+sonnet/T10/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'code_smells': 2}
+sonnet/T14/r1 compiles_as_is=False after_fix=False lint_ran=False actionable=0 cats={}
+sonnet/T20/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+opus/T04/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=4 cats={'compose': 4}
+opus/T05/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+opus/T10/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=2 cats={'compose': 1, 'code_smells': 1}
+opus/T14/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}
+opus/T20/r1 compiles_as_is=True after_fix=True lint_ran=True actionable=0 cats={}

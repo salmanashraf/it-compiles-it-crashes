@@ -1,0 +1,21 @@
+# Build output and integrated projects (about 5 GB): regenerate with scripts/run_batch.sh
+projects/
+template/build/
+template/app/build/
+template/.gradle/
+template/.kotlin/
+template/local.properties
+# Analyser jars: fetch with tools/download.sh
+tools/*.jar
+# Private paths to the human-baseline apps
+baseline-apps.json
+# Screenshots, recordings and binaries are not published
+*.png
+*.jpg
+*.webp
+*.mp4
+*.apk
+*.aab
+*.pdf
+.DS_Store
+__pycache__/

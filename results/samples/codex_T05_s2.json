@@ -1,0 +1,132 @@
+{
+ "task_id": "T05",
+ "agent": "codex",
+ "sample": "s2",
+ "files_labelled": 8,
+ "kotlin_files": 2,
+ "kotlin_loc": 315,
+ "deps": 6,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.currentlocation",
+ "compiles_as_is": false,
+ "build_secs": 17,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T05/s2/app/src/main/java/com/example/currentlocation/MainActivity.kt:61:13 Unresolved reference 'accessibilityHeading'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.activity:activity-ktx 1.9.1->1.13.0",
+  "androidx.lifecycle:lifecycle-runtime-ktx 2.8.4->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.4->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T05/s2/app/src/main/java/com/example/currentlocation/MainActivity.kt:61:13 Unresolved reference 'accessibilityHeading'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/LocationViewModel.kt",
+   "line": "75",
+   "message": "The function refresh is too long (67). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/LocationViewModel.kt",
+   "line": "75",
+   "message": "Function refresh has 3 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/LocationViewModel.kt",
+   "line": "100",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/LocationViewModel.kt",
+   "line": "113",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/MainActivity.kt",
+   "line": "48",
+   "message": "The function onCreate is too long (74). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/MainActivity.kt",
+   "line": "51",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/MainActivity.kt",
+   "line": "60",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/currentlocation/MainActivity.kt",
+   "line": "64",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 8,
+ "actionable_count": 8,
+ "severity_weighted": 8,
+ "by_category": {
+  "code_smells": 8
+ },
+ "unmapped_rules": []
+}

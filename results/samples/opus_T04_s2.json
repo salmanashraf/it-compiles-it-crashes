@@ -1,0 +1,98 @@
+{
+ "task_id": "T04",
+ "agent": "opus",
+ "sample": "s2",
+ "files_labelled": 7,
+ "kotlin_files": 4,
+ "kotlin_loc": 275,
+ "deps": 9,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 9,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/opus/T04/s2/app/src/main/java/com/example/app/CameraScreen.kt:20:43 Cannot access 'val RowColumnParentData?.weight: Float': it is internal in file."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.09.03->2026.06.01",
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.activity:activity-compose 1.9.2->1.13.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.6->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.6->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/opus/T04/s2/app/src/main/java/com/example/app/CameraScreen.kt:20:43 Cannot access 'val RowColumnParentData?.weight: Float': it is internal in file."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "ModifierMissing",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "45",
+   "message": "This @Composable function emits content but doesn't have a modifier parameter. See https://mrmans0n.github.io/compose-rules/rules/#when-should-i-expose-modifier-parameters for more information.",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "45",
+   "message": "The function CameraScreen is too long (94). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "SwallowedException",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "58",
+   "message": "The caught exception is swallowed. The original exception could be lost.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "CameraScreen.kt",
+   "line": "45",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 4,
+ "actionable_count": 3,
+ "severity_weighted": 3,
+ "by_category": {
+  "compose": 1,
+  "code_smells": 2
+ },
+ "unmapped_rules": []
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T14/s2/app/src/main/java/com/example/app/MainActivity.kt">
+	<error line="65" column="13" severity="warning" message="Composable functions should only be emitting content into the composition from one source at their top level.
+See https://mrmans0n.github.io/compose-rules/rules/#do-not-emit-multiple-pieces-of-content for more information." source="detekt.MultipleEmitters" />
+	<error line="67" column="17" severity="warning" message="Using `mutableStateOf` in a @Composable function without it being inside of a remember function.
+If you don&apos;t remember the state instance, a new state instance will be created when the function is recomposed.
+See https://mrmans0n.github.io/compose-rules/rules/#state-should-be-remembered-in-composables for more information." source="detekt.RememberMissing" />
+	<error line="44" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="65" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/opus/T14/s2/app/src/main/java/com/example/app/MainViewModel.kt">
+	<error line="27" column="80" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/opus/T14/s2/app/src/main/java/com/example/app/auth/TokenStore.kt">
+	<error line="98" column="21" severity="warning" message="Private function `readResolve` is unused." source="detekt.UnusedPrivateMember" />
+</file>
+<file name="projects/opus/T14/s2/app/src/main/java/com/example/app/network/NetworkModule.kt">
+	<error line="18" column="25" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="19" column="22" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="projects/opus/T14/s2/app/src/main/java/com/example/app/network/TokenAuthenticator.kt">
+	<error line="18" column="18" severity="warning" message="Function authenticate has 6 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="36" column="56" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="36" column="61" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

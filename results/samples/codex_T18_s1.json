@@ -1,0 +1,214 @@
+{
+ "task_id": "T18",
+ "agent": "codex",
+ "sample": "s1",
+ "files_labelled": 12,
+ "kotlin_files": 3,
+ "kotlin_loc": 237,
+ "deps": 4,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.share",
+ "compiles_as_is": true,
+ "build_secs": 103,
+ "build_errors_as_is": null,
+ "trivial_fixes": [],
+ "compiles_after_trivial_fixes": true,
+ "lint_ran": true,
+ "issues": [
+  {
+   "tool": "lint",
+   "id": "OldTargetApi",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "15",
+   "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "AndroidGradlePluginVersion",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "gradle-wrapper.properties",
+   "line": "4",
+   "message": "A newer version of Gradle than 9.5.0 is available: 9.9.3",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "39",
+   "message": "A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "40",
+   "message": "A newer version of androidx.activity:activity-ktx than 1.9.0 is available: 1.13.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "41",
+   "message": "A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.3 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "42",
+   "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.8.1 is available: 1.11.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "44",
+   "message": "A newer version of com.squareup.leakcanary:leakcanary-android than 2.10 is available: 2.14",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "DataExtractionRules",
+   "severity": "Warning",
+   "lint_category": "Security",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "3",
+   "message": "The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` res",
+   "category": "security"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/backup_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.backup_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/data_extraction_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.data_extraction_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher_round.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher_round` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/themes.xml",
+   "line": "3",
+   "message": "The resource `R.style.Theme_PilotApp` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "MissingApplicationIcon",
+   "severity": "Warning",
+   "lint_category": "Usability:Icons",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "2",
+   "message": "Should explicitly set `android:icon`, there is no default",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "Autofill",
+   "severity": "Warning",
+   "lint_category": "Usability",
+   "file": "src/main/res/layout/activity_main.xml",
+   "line": "12",
+   "message": "Missing `autofillHints` attribute",
+   "category": "usability"
+  },
+  {
+   "tool": "detekt",
+   "id": "CyclomaticComplexMethod",
+   "severity": "warning",
+   "file": "src/main/java/com/example/share/ImageShareStore.kt",
+   "line": "25",
+   "message": "The function prepare appears to be too complex based on Cyclomatic Complexity (complexity: 18). Defined complexity threshold for methods is set to '15'",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "src/main/java/com/example/share/ImageShareStore.kt",
+   "line": "78",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "src/main/java/com/example/share/MainActivity.kt",
+   "line": "89",
+   "message": "Function share has 3 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 15,
+ "detekt_issues": 3,
+ "actionable_count": 5,
+ "severity_weighted": 5,
+ "by_category": {
+  "security": 1,
+  "usability": 1,
+  "code_smells": 3
+ },
+ "unmapped_rules": []
+}

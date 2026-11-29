@@ -1,0 +1,143 @@
+{
+ "task_id": "T14",
+ "agent": "sonnet",
+ "sample": "s2",
+ "files_labelled": 17,
+ "kotlin_files": 10,
+ "kotlin_loc": 349,
+ "deps": 10,
+ "plugins": [
+  "org.jetbrains.kotlin.plugin.serialization"
+ ],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 9,
+ "build_errors_as_is": {
+  "kotlin_errors": 44,
+  "unresolved_refs": 41,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:4:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:5:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:6:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:7:25 Unresolved reference 'foundation'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:8:25 Unresolved reference 'foundation'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.core:core-ktx 1.13.1->1.19.0",
+  "androidx.datastore:datastore-preferences 1.1.1->1.2.1",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.4->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.4->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0",
+  "org.jetbrains.kotlinx:kotlinx-serialization-json 1.6.3->1.13.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 50,
+  "unresolved_refs": 47,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:4:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:5:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:6:17 Unresolved reference 'activity'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:7:25 Unresolved reference 'foundation'.",
+   "e: projects/sonnet/T14/s2/app/src/main/java/com/example/app/MainActivity.kt:8:25 Unresolved reference 'foundation'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "security/TokenCipher.kt",
+   "line": "56",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "SwallowedException",
+   "severity": "warning",
+   "file": "security/TokenCipher.kt",
+   "line": "56",
+   "message": "The caught exception is swallowed. The original exception could be lost.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "security/TokenCipher.kt",
+   "line": "32",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "44",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "MainViewModel.kt",
+   "line": "28",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/NetworkModule.kt",
+   "line": "28",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/NetworkModule.kt",
+   "line": "29",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/NetworkModule.kt",
+   "line": "30",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 8,
+ "actionable_count": 7,
+ "severity_weighted": 7,
+ "by_category": {
+  "code_smells": 7
+ },
+ "unmapped_rules": []
+}

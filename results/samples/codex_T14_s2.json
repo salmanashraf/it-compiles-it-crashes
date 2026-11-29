@@ -1,0 +1,257 @@
+{
+ "task_id": "T14",
+ "agent": "codex",
+ "sample": "s2",
+ "files_labelled": 9,
+ "kotlin_files": 5,
+ "kotlin_loc": 246,
+ "deps": 3,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": true,
+ "build_secs": 24,
+ "build_errors_as_is": null,
+ "trivial_fixes": [],
+ "compiles_after_trivial_fixes": true,
+ "lint_ran": true,
+ "issues": [
+  {
+   "tool": "lint",
+   "id": "OldTargetApi",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "15",
+   "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "AndroidGradlePluginVersion",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "gradle-wrapper.properties",
+   "line": "4",
+   "message": "A newer version of Gradle than 9.5.0 is available: 9.9.3",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "40",
+   "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.8.1 is available: 1.11.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "41",
+   "message": "A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.5.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "42",
+   "message": "A newer version of com.squareup.retrofit2:retrofit than 2.11.0 is available: 3.0.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "44",
+   "message": "A newer version of com.squareup.leakcanary:leakcanary-android than 2.10 is available: 2.14",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "DataExtractionRules",
+   "severity": "Warning",
+   "lint_category": "Security",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "8",
+   "message": "The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` res",
+   "category": "security"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/backup_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.backup_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/data_extraction_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.data_extraction_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher_round.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher_round` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/strings.xml",
+   "line": "3",
+   "message": "The resource `R.string.app_name` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/themes.xml",
+   "line": "3",
+   "message": "The resource `R.style.Theme_PilotApp` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "MissingApplicationIcon",
+   "severity": "Warning",
+   "lint_category": "Usability:Icons",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "6",
+   "message": "Should explicitly set `android:icon`, there is no default",
+   "category": "harness"
+  },
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "49",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "65",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "92",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "139",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "162",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "29",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "30",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "31",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "32",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 14,
+ "detekt_issues": 9,
+ "actionable_count": 10,
+ "severity_weighted": 10,
+ "by_category": {
+  "security": 1,
+  "code_smells": 9
+ },
+ "unmapped_rules": []
+}

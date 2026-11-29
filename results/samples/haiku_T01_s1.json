@@ -1,0 +1,206 @@
+{
+ "task_id": "T01",
+ "agent": "haiku",
+ "sample": "s1",
+ "files_labelled": 12,
+ "kotlin_files": 8,
+ "kotlin_loc": 392,
+ "deps": 13,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 13,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T01/s1/app/src/main/java/com/example/app/LoginActivity.kt:29:41 Unresolved reference 'fillMaxSize'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.12.01->2026.06.01",
+  "androidx.core:core-ktx 1.15.0->1.19.0",
+  "androidx.activity:activity-compose 1.9.3->1.13.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.7->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.7->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.9.0->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T01/s1/app/src/main/java/com/example/app/LoginActivity.kt:29:41 Unresolved reference 'fillMaxSize'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "LambdaParameterInRestartableEffect",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "45",
+   "message": "Lambda parameters in a @Composable that are referenced directly inside of restarting effects can cause issues or unpredictable behavior. If restarting the effect is ok, you can add the reference to th",
+   "category": "compose"
+  },
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "67",
+   "message": "The function LoginScreen is too long (96). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "43",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "67",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "177",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "183",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "UnusedPrivateMember",
+   "severity": "warning",
+   "file": "ui/login/LoginScreen.kt",
+   "line": "183",
+   "message": "Private function `LoginScreenPreview` is unused.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "TooGenericExceptionCaught",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "37",
+   "message": "The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "SwallowedException",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "35",
+   "message": "The caught exception is swallowed. The original exception could be lost.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "SwallowedException",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "37",
+   "message": "The caught exception is swallowed. The original exception could be lost.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "31",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "31",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/AuthRepository.kt",
+   "line": "31",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/ApiClient.kt",
+   "line": "14",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/ApiClient.kt",
+   "line": "15",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "data/remote/ApiClient.kt",
+   "line": "16",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 16,
+ "actionable_count": 12,
+ "severity_weighted": 12,
+ "by_category": {
+  "compose": 1,
+  "code_smells": 11
+ },
+ "unmapped_rules": []
+}

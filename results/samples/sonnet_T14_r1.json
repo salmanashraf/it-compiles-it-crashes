@@ -1,0 +1,82 @@
+{
+ "task_id": "T14",
+ "agent": "sonnet",
+ "sample": "r1",
+ "files_labelled": 19,
+ "kotlin_files": 12,
+ "kotlin_loc": 422,
+ "deps": 15,
+ "plugins": [
+  "org.jetbrains.kotlin.plugin.serialization",
+  "org.jetbrains.kotlin.kapt",
+  "com.google.dagger.hilt.android"
+ ],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 29,
+ "build_errors_as_is": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [],
+  "first_errors": [
+   "error: [Hilt] Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library.: java.lang.IllegalArgumentException: Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library.",
+   "  \u001b[1;31m[Hilt] Processing did not complete. See error above for details.\u001b[0m",
+   "error: [Hilt] Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library.: java.lang.IllegalArgumentException: Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library.",
+   "  \u001b[1;31m[Hilt] Processing did not complete. See error above for details.\u001b[0m",
+   "error: [Hilt] Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library.: java.lang.IllegalArgumentException: Provided Metadata instance has version 2.4.0, while maximum supported version is 2.1.0. To support newer versions, update the kotlinx-metadata-jvm library."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.09.00->2026.06.01",
+  "androidx.activity:activity-compose 1.9.2->1.13.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.7->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-serialization-json 1.7.3->1.13.0",
+  "androidx.security:security-crypto 1.1.0-alpha06->1.1.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.7->2.11.0",
+  "com.google.dagger:hilt-android 2.51.1->2.59.2",
+  "com.google.dagger:hilt-android-compiler 2.51.1->2.59.2"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 0,
+  "unresolved_refs": 0,
+  "error_kinds": [],
+  "first_errors": []
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "56",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "87",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 2,
+ "actionable_count": 0,
+ "severity_weighted": 0,
+ "by_category": {},
+ "unmapped_rules": []
+}

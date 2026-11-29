@@ -1,0 +1,22 @@
+{
+ "task_id": "T14",
+ "agent": "codex",
+ "sample": "r1",
+ "device": "emulator-5554",
+ "apk": true,
+ "package": "pilot.codext14r1",
+ "launcher": null,
+ "no_launcher": true,
+ "launch_crash": false,
+ "in_foreground_after_launch": false,
+ "permission_dialog_on_launch": false,
+ "action_button": null,
+ "permission_requested": false,
+ "rotation_crash": false,
+ "background_crash": false,
+ "leak_count": 0,
+ "leaking_classes": [],
+ "heap_dumped": false,
+ "retained_objects_seen": 0,
+ "any_crash": false
+}

@@ -1,0 +1,30 @@
+
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:8:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:9:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:10:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:11:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:12:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:13:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:14:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:15:8 Unresolved reference 'kotlinx'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:18:19 Unresolved reference 'Flow'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:36:28 Unresolved reference 'Flow'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:36:44 Unresolved reference 'callbackFlow'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:41:17 Unresolved reference 'trySend'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:62:9 Unresolved reference 'awaitClose'.
+e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:64:20 Unresolved reference 'emit'.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 19s

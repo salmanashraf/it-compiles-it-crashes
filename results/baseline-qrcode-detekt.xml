@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/String.kt">
+	<error line="120" column="12" severity="warning" message="The function toPhoneType appears to be too complex based on Cyclomatic Complexity (complexity: 22). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="1" column="1" severity="warning" message="File &apos;QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/String.kt&apos; with &apos;16&apos; functions detected. Defined threshold inside files is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="94" column="12" severity="warning" message="Function toCountryEmoji has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="153" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/String.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="100" column="67" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="100" column="74" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="101" column="68" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="101" column="75" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/BarcodeFormat.kt">
+	<error line="6" column="19" severity="warning" message="The function toStringId appears to be too complex based on Cyclomatic Complexity (complexity: 15). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/BarcodeFormat.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/BarcodeSchema.kt">
+	<error line="6" column="19" severity="warning" message="The function toImageId appears to be too complex based on Cyclomatic Complexity (complexity: 18). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="28" column="19" severity="warning" message="The function toStringId appears to be too complex based on Cyclomatic Complexity (complexity: 19). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="49" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/BarcodeSchema.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/ParsedBarcode.kt">
+	<error line="6" column="7" severity="warning" message="Class &apos;ParsedBarcode&apos; with &apos;14&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="210" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/ParsedBarcode.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="3" column="1" severity="warning" message="com.sa.qrcode.scanner.models.schema.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/VCard.kt">
+	<error line="39" column="13" severity="warning" message="The function parse is too long (81). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="39" column="13" severity="warning" message="Function parse has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="202" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/VCard.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="8" column="1" severity="warning" message="ezvcard.property.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/BoardingPass.kt">
+	<error line="11" column="19" severity="warning" message="The constructor(name: String?, pnr: String?, from: String?, to: String?, carrier: String?, flight: String?, date: String?, cabin: String?, seat: String?, seq: String?, ticket: String?, selectee: String?, ffAirline: String?, ffNo: String?, fasttrack: String?, blob: String?) has too many parameters. The current threshold is set to 7." source="detekt.LongParameterList" />
+	<error line="34" column="13" severity="warning" message="Function parse has 7 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="115" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/BoardingPass.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="113" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="41" column="22" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="44" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="44" column="49" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="44" column="59" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="46" column="40" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="50" column="22" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="54" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="55" column="42" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="55" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="56" column="43" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="56" column="47" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="57" column="41" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="57" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="58" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="58" column="50" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="59" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="59" column="49" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="60" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="60" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="61" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="61" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="62" column="43" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="62" column="47" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="63" column="42" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="63" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="76" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="76" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="76" column="58" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="77" column="42" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="82" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="82" column="54" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="82" column="69" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="85" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="85" column="59" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="88" column="41" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="88" column="50" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="95" column="43" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="95" column="52" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="96" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="96" column="53" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="97" column="39" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="97" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="98" column="34" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="100" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="100" column="58" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="31" column="27" severity="warning" message="Private property `TAG` is unused." source="detekt.UnusedPrivateProperty" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Wifi.kt">
+	<error line="6" column="11" severity="warning" message="The constructor(encryption: String?, name: String?, password: String?, isHidden: Boolean?, anonymousIdentity: String?, identity: String?, eapMethod: String?, phase2Method: String?) has too many parameters. The current threshold is set to 7." source="detekt.LongParameterList" />
+	<error line="31" column="13" severity="warning" message="Function parse has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="73" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Wifi.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="3" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/ESettingsFragment.kt">
+	<error line="30" column="7" severity="warning" message="Class &apos;ESettingsFragment&apos; with &apos;14&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="66" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="67" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="73" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="74" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="75" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="77" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="83" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="85" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="87" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="137" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/CreateBarcodeFragment.kt">
+	<error line="236" column="17" severity="warning" message="The function showSchema appears to be too complex based on Cyclomatic Complexity (complexity: 22). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="37" column="7" severity="warning" message="Class &apos;CreateBarcodeFragment&apos; with &apos;16&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="136" column="95" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="137" column="95" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="19" column="1" severity="warning" message="com.sa.qrcode.scanner.feature.bottomtabs.createcode.qr.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="20" column="1" severity="warning" message="com.sa.qrcode.scanner.feature.bottomtabs.createcode.barcode.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="103" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="131" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="159" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="160" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="161" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="162" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="256" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="184" column="20" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeOtpFragmentE.kt">
+	<error line="24" column="7" severity="warning" message="Class &apos;CreateQrCodeOtpFragmentE&apos; with &apos;11&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="73" column="69" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="121" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeOtpFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="104" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/CreateBarcodeActivity.kt">
+	<error line="255" column="17" severity="warning" message="The function showFragment appears to be too complex based on Cyclomatic Complexity (complexity: 44). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="43" column="7" severity="warning" message="Class &apos;CreateBarcodeActivity&apos; with &apos;25&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="203" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="215" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="200" column="17" severity="warning" message="Function readDataFromVCardUri has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="26" column="1" severity="warning" message="com.sa.qrcode.scanner.feature.bottomtabs.createcode.barcode.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="27" column="1" severity="warning" message="com.sa.qrcode.scanner.feature.bottomtabs.createcode.qr.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="257" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="262" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="263" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="265" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="268" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="269" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="271" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="272" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="273" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="274" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/scan/file/ScanBarcodeFromFileActivity.kt">
+	<error line="35" column="7" severity="warning" message="Class &apos;ScanBarcodeFromFileActivity&apos; with &apos;18&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="31" column="1" severity="warning" message="com.google.zxing.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="143" column="23" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="38" column="27" severity="warning" message="Private property `CHOOSE_FILE_REQUEST_CODE` is unused." source="detekt.UnusedPrivateProperty" />
+	<error line="39" column="27" severity="warning" message="Private property `CHOOSE_FILE_AGAIN_REQUEST_CODE` is unused." source="detekt.UnusedPrivateProperty" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/scan/ScanBarcodeFromCameraFragment.kt">
+	<error line="42" column="7" severity="warning" message="Class &apos;ScanBarcodeFromCameraFragment&apos; with &apos;36&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="178" column="66" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="179" column="65" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="373" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/scan/ScanBarcodeFromCameraFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="20" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="27" column="1" severity="warning" message="com.google.zxing.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="317" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="51" column="53" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="54" column="28" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="346" column="65" severity="warning" message="This explicit usage of `it` as the lambda parameter name can be omitted." source="detekt.ExplicitItLambdaParameter" />
+	<error line="350" column="70" severity="warning" message="This explicit usage of `it` as the lambda parameter name can be omitted." source="detekt.ExplicitItLambdaParameter" />
+	<error line="354" column="65" severity="warning" message="This explicit usage of `it` as the lambda parameter name can be omitted." source="detekt.ExplicitItLambdaParameter" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/BarcodeHistoryFragment.kt">
+	<error line="27" column="7" severity="warning" message="Class &apos;BarcodeHistoryFragment&apos; with &apos;12&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="86" column="62" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="32" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="99" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="100" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="102" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="103" column="35" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="104" column="62" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/export/ExportHistoryActivity.kt">
+	<error line="26" column="7" severity="warning" message="Class &apos;ExportHistoryActivity&apos; with &apos;12&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="137" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/export/ExportHistoryActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="84" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/BarcodeActivity.kt">
+	<error line="634" column="17" severity="warning" message="The function showBarcodeImage is too long (62). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="50" column="7" severity="warning" message="Class BarcodeActivity is too large. Consider splitting it into smaller pieces." source="detekt.LargeClass" />
+	<error line="139" column="17" severity="warning" message="The function applySettings appears to be too complex based on Cyclomatic Complexity (complexity: 22). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="50" column="7" severity="warning" message="Class &apos;BarcodeActivity&apos; with &apos;75&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="549" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="567" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="693" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="139" column="17" severity="warning" message="Function applySettings has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="25" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="657" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="683" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="88" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="547" column="79" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="547" column="84" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="566" column="67" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="566" column="73" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="566" column="79" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="641" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="641" column="52" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="647" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="647" column="52" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="651" column="46" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="651" column="52" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="659" column="50" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="659" column="56" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="663" column="33" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="668" column="50" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="668" column="56" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="678" column="38" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="678" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/otp/OtpActivity.kt">
+	<error line="23" column="7" severity="warning" message="Class &apos;OtpActivity&apos; with &apos;14&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="148" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/otp/OtpActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="117" column="36" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="118" column="65" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="135" column="37" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="136" column="37" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="142" column="28" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/BarcodeImageActivity.kt">
+	<error line="20" column="7" severity="warning" message="Class &apos;BarcodeImageActivity&apos; with &apos;15&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="134" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="111" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="113" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="114" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="117" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="118" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="120" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="124" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="126" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="36" column="45" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="111" column="71" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="111" column="77" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="113" column="88" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="113" column="94" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="114" column="76" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="114" column="82" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="118" column="83" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="118" column="89" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="118" column="167" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="120" column="75" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="120" column="81" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="124" column="63" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="124" column="69" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/save/SaveBarcodeAsImageActivity.kt">
+	<error line="27" column="7" severity="warning" message="Class &apos;SaveBarcodeAsImageActivity&apos; with &apos;11&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="127" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="128" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="120" column="76" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="120" column="81" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="123" column="82" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="123" column="87" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="124" column="83" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="124" column="88" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="128" column="83" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="128" column="88" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="129" column="83" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="129" column="88" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="143" column="48" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="143" column="53" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/save/SaveBarcodeAsTextActivity.kt">
+	<error line="25" column="7" severity="warning" message="Class &apos;SaveBarcodeAsTextActivity&apos; with &apos;11&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/Settings.kt">
+	<error line="14" column="7" severity="warning" message="Class &apos;Settings&apos; with &apos;13&apos; functions detected. Defined threshold inside classes is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeImageGenerator.kt">
+	<error line="19" column="28" severity="warning" message="The function generateBitmapAsync(barcode: Barcode, width: Int, height: Int, margin: Int, codeColor: Int, backgroundColor: Int) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="37" column="23" severity="warning" message="The function generateBitmap(barcode: Barcode, width: Int, height: Int, margin: Int, codeColor: Int, backgroundColor: Int) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="146" column="30" severity="warning" message="The function generateBitmapRounded(barcode: Barcode, width: Int, height: Int, margin: Int, codeColor: Int, backgroundColor: Int, cornerRadiusRatio: Float, moduleScale: Float) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="169" column="35" severity="warning" message="The function drawRoundedModules(matrix: BitMatrix, outWidth: Int, outHeight: Int, codeColor: Int, backgroundColor: Int, cornerRadiusRatio: Float, moduleScale: Float) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="266" column="26" severity="warning" message="The function overlayCenterLogo(base: Bitmap, logo: Bitmap, sizeRatio: Float, drawBackground: Boolean, backgroundColor: Int, backgroundCornerRadiusDp: Float) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="296" column="31" severity="warning" message="The function generateBitmapWithLogo(barcode: Barcode, width: Int, height: Int, margin: Int, codeColor: Int, backgroundColor: Int, logo: Bitmap, logoSizeRatio: Float, useRoundedModules: Boolean) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="15" column="8" severity="warning" message="Object &apos;BarcodeImageGenerator&apos; with &apos;13&apos; functions detected. Defined threshold inside objects is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="30" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="54" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="63" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="55" column="13" severity="warning" message="Exception is a too generic Exception. Prefer throwing specific exceptions that indicate a specific error case." source="detekt.TooGenericExceptionThrown" />
+	<error line="218" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="247" column="44" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="248" column="67" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="248" column="77" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="189" column="13" severity="warning" message="Private property `r` is unused." source="detekt.UnusedPrivateProperty" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/WifiConnector.kt">
+	<error line="18" column="16" severity="warning" message="The function connect(context: Context, authType: String, name: String, password: String, isHidden: Boolean, anonymousIdentity: String, identity: String, eapMethod: String, phase2Method: String) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="52" column="29" severity="warning" message="The function tryToConnect(context: Context, authType: String, name: String, password: String, isHidden: Boolean, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="72" column="35" severity="warning" message="The function tryToConnectNewApi(context: Context, authType: String, name: String, password: String, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="107" column="46" severity="warning" message="The function connectToWpa2EapNetworkNewApi(context: Context, name: String, password: String, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="148" column="46" severity="warning" message="The function connectToWpa3EapNetworkNewApi(context: Context, name: String, password: String, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="189" column="35" severity="warning" message="The function tryToConnectOldApi(context: Context, authType: String, name: String, password: String, isHidden: Boolean, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="257" column="46" severity="warning" message="The function connectToWpa2EapNetworkOldApi(context: Context, name: String, password: String, isHidden: Boolean, anonymousIdentity: String, identity: String, eapMethod: Int?, phase2Method: Int?) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="15" column="8" severity="warning" message="Object &apos;WifiConnector&apos; with &apos;22&apos; functions detected. Defined threshold inside objects is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="44" column="26" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="377" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/WifiConnector.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="66" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="85" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="87" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="204" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="342" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeSaver.kt">
+	<error line="26" column="8" severity="warning" message="Object &apos;BarcodeSaver&apos; with &apos;15&apos; functions detected. Defined threshold inside objects is set to &apos;11&apos;" source="detekt.TooManyFunctions" />
+	<error line="44" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="57" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="70" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="82" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="186" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeSaver.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="145" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeParser.kt">
+	<error line="24" column="9" severity="warning" message="The function parseSchema appears to be too complex based on Cyclomatic Complexity (complexity: 20). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="49" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeParser.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="4" column="1" severity="warning" message="com.sa.qrcode.scanner.models.schema.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/HistoryMockSeeder.kt">
+	<error line="33" column="17" severity="warning" message="The function mockBarcodes is too long (85). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="48" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="55" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="62" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="71" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="78" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="85" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="92" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="100" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="108" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="115" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeWifiFragmentE.kt">
+	<error line="64" column="69" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="87" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeWifiFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/Logger.kt">
+	<error line="8" column="31" severity="warning" message="This empty block of code can be removed." source="detekt.EmptyFunctionBlock" />
+	<error line="11" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/Logger.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="8" column="13" severity="warning" message="Function parameter `error` is unused." source="detekt.UnusedParameter" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/DateFormat.kt">
+	<error line="9" column="14" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="27" column="14" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="9" column="14" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+	<error line="27" column="14" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+	<error line="30" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/DateFormat.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Email.kt">
+	<error line="62" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="84" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Email.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/ScannerCameraHelper.kt">
+	<error line="14" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="38" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/ScannerCameraHelper.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeImageScanner.kt">
+	<error line="29" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="52" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeImageScanner.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeImageSaver.kt">
+	<error line="46" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="60" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="86" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeImageSaver.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="67" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="30" column="55" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="43" column="63" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="76" column="71" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/ContactHelper.kt">
+	<error line="151" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="160" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="16" column="9" severity="warning" message="Function getPhone has 4 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="33" column="9" severity="warning" message="Function getContact has 5 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="60" column="17" severity="warning" message="Function buildContactPhoneDetails has 4 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="165" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/ContactHelper.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="143" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/BaseCreateBarcodeFragment.kt">
+	<error line="9" column="16" severity="warning" message="The file name &apos;BaseCreateBarcodeFragment&apos; does not match the name of the single top-level declaration &apos;EBasCreateBarcodeFragment&apos;." source="detekt.MatchingDeclarationName" />
+	<error line="4" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/Adapter/AppAdapter.kt">
+	<error line="1" column="1" severity="warning" message="Package name should match the pattern: [a-z]+(\.[a-z][A-Za-z0-9]*)*" source="detekt.PackageNaming" />
+	<error line="68" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/Adapter/AppAdapter.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="39" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/Recycler/UniformSpacingItemDecoration.kt">
+	<error line="1" column="1" severity="warning" message="The package declaration does not match the actual file location." source="detekt.InvalidPackageDeclaration" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/Recycler/GridSpacingItemDecoration.kt">
+	<error line="1" column="1" severity="warning" message="The package declaration does not match the actual file location." source="detekt.InvalidPackageDeclaration" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/di/DependencyInjection.kt">
+	<error line="63" column="30" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/di/DependencyInjection.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="7" column="1" severity="warning" message="com.sa.qrcode.scanner.usecase.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Uri.kt">
+	<error line="10" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Uri.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Context.kt">
+	<error line="24" column="6" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Context.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Int.kt">
+	<error line="5" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Int.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Vibrator.kt">
+	<error line="13" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Vibrator.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/StringBuilder.kt">
+	<error line="10" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/StringBuilder.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Double.kt">
+	<error line="5" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Double.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Long.kt">
+	<error line="5" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Long.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/ByteArray.kt">
+	<error line="7" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/ByteArray.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Other.kt">
+	<error line="3" column="97" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Other.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Boolean.kt">
+	<error line="5" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/Boolean.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/AppCompatActivity.kt">
+	<error line="13" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/extension/AppCompatActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/utils/Constants.kt">
+	<error line="9" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/utils/Constants.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="3" column="1" severity="warning" message="The class Constants only contains utility functions. Consider defining it as an object." source="detekt.UtilityClassWithPublicConstructor" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/Barcode.kt">
+	<error line="25" column="17" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/Barcode.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="13" column="12" severity="warning" message="The class Barcode implements the `Serializable` interface and should thus define a `serialVersionUID`." source="detekt.SerialVersionUIDInSerializableClass" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/QrDesign.kt">
+	<error line="26" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="28" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="29" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="30" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="31" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="32" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/SearchEngine.kt">
+	<error line="13" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/SearchEngine.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/Contact.kt">
+	<error line="20" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/Contact.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/ExportBarcode.kt">
+	<error line="12" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/ExportBarcode.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/App.kt">
+	<error line="31" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/App.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="10" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Bookmark.kt">
+	<error line="60" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Bookmark.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Url.kt">
+	<error line="32" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Url.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/VEvent.kt">
+	<error line="147" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/VEvent.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="3" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="67" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Mms.kt">
+	<error line="43" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Mms.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/OtpAuth.kt">
+	<error line="30" column="13" severity="warning" message="Function parse has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+	<error line="79" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/OtpAuth.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="7" column="12" severity="warning" message="The class OtpAuth implements the `Serializable` interface and should thus define a `serialVersionUID`." source="detekt.SerialVersionUIDInSerializableClass" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Sms.kt">
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Sms.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Schema.kt">
+	<error line="28" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Schema.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/GoogleMaps.kt">
+	<error line="21" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/GoogleMaps.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Youtube.kt">
+	<error line="21" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Youtube.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/MeCard.kt">
+	<error line="130" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/MeCard.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="3" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Phone.kt">
+	<error line="24" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Phone.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Geo.kt">
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Geo.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Other.kt">
+	<error line="7" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Other.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Cryptocurrency.kt">
+	<error line="113" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/models/schema/Cryptocurrency.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="28" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/formats/ESupportedFormatsActivity.kt">
+	<error line="59" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/formats/ESupportedFormatsActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/formats/EFormatsAdapter.kt">
+	<error line="55" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/formats/EFormatsAdapter.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/camera/EChooseCameraActivity.kt">
+	<error line="70" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/camera/EChooseCameraActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/permissions/EAllPermissionsActivity.kt">
+	<error line="26" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/permissions/EAllPermissionsActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/theme/EChooseThemeActivity.kt">
+	<error line="95" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/settings/theme/EChooseThemeActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="25" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeAllActivity.kt">
+	<error line="91" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeAllActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeBookmarkFragmentE.kt">
+	<error line="49" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeBookmarkFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="47" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeAppFragmentE.kt">
+	<error line="13" column="1" severity="warning" message="com.sa.qrcode.scanner.extension.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeMmsFragmentE.kt">
+	<error line="67" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeMmsFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="60" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeTextFragmentE.kt">
+	<error line="69" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeTextFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodePhoneFragmentE.kt">
+	<error line="58" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodePhoneFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeEmailFragmentE.kt">
+	<error line="52" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeEmailFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="21" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="50" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeVCardFragmentE.kt">
+	<error line="56" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeVCardFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeEventFragmentE.kt">
+	<error line="37" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeEventFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeSmsFragmentE.kt">
+	<error line="63" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeSmsFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeMeCardFragmentE.kt">
+	<error line="52" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeMeCardFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeLocationFragmentE.kt">
+	<error line="65" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeLocationFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="63" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeCryptocurrencyFragmentE.kt">
+	<error line="72" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/qr/CreateQrCodeCryptocurrencyFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="22" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="64" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="70" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="38" column="13" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="39" column="13" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateUpcEFragmentE.kt">
+	<error line="40" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateUpcEFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="28" column="97" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateBarcodeAllActivity.kt">
+	<error line="71" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateBarcodeAllActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateAztecFragmentE.kt">
+	<error line="36" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateAztecFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCodabarFragmentE.kt">
+	<error line="35" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCodabarFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode39FragmentE.kt">
+	<error line="35" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode39FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode93FragmentE.kt">
+	<error line="35" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode93FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateItf14FragmentE.kt">
+	<error line="42" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateItf14FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="30" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode128FragmentE.kt">
+	<error line="39" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateCode128FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateDataMatrixFragmentE.kt">
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateDataMatrixFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateUpcAFragmentE.kt">
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateUpcAFragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="29" column="97" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateEan13FragmentE.kt">
+	<error line="42" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateEan13FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="30" column="97" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreatePdf417FragmentE.kt">
+	<error line="42" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreatePdf417FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateEan8FragmentE.kt">
+	<error line="41" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/createcode/barcode/CreateEan8FragmentE.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/scan/file/CropImageView.kt">
+	<error line="31" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/scan/file/CropImageView.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/BarcodeHistoryAdapter.kt">
+	<error line="103" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/BarcodeHistoryAdapter.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="22" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/BarcodeHistoryListFragment.kt">
+	<error line="113" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/bottomtabs/history/BarcodeHistoryListFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="55" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/MainActivity.kt">
+	<error line="91" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/MainActivity.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/tile/EQuickSettingsTileService.kt">
+	<error line="18" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/tile/EQuickSettingsTileService.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SettingsButton.kt">
+	<error line="75" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SettingsButton.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/IconButtonWithDelimiter.kt">
+	<error line="62" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/IconButtonWithDelimiter.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="22" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="41" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="50" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="54" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SettingsRadioButton.kt">
+	<error line="57" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SettingsRadioButton.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/ResultPointsView.kt">
+	<error line="88" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/ResultPointsView.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="5" column="1" severity="warning" message="android.graphics.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+	<error line="30" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="18" column="78" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="76" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="23" column="17" severity="warning" message="Private property `rect` is unused." source="detekt.UnusedPrivateProperty" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/IconButton.kt">
+	<error line="58" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/IconButton.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/DateTimePickerButton.kt">
+	<error line="62" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/DateTimePickerButton.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="23" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SquareImageView.kt">
+	<error line="20" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dynamicview/SquareImageView.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ErrorDialogFragment.kt">
+	<error line="57" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ErrorDialogFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="48" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="52" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/EditBarcodeNameDialogFragment.kt">
+	<error line="71" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/EditBarcodeNameDialogFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="36" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="54" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="55" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="38" column="13" severity="warning" message="Private property `view` is unused." source="detekt.UnusedPrivateProperty" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ChooseSearchEngineDialogFragment.kt">
+	<error line="56" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ChooseSearchEngineDialogFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="51" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/DeleteConfirmationDialogFragment.kt">
+	<error line="47" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/DeleteConfirmationDialogFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="41" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="42" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ConfirmBarcodeDialogFragment.kt">
+	<error line="56" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/commonutils/dialog/ConfirmBarcodeDialogFragment.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="34" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="50" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+	<error line="51" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/feature/barcode/customize/CustomizeQrActivity.kt">
+	<error line="65" column="1" severity="warning" message="Line detected, which is longer than the defined maximum line length in the code style." source="detekt.MaxLineLength" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/BaseApp.kt">
+	<error line="25" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/BaseApp.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/OTPGenerator.kt">
+	<error line="48" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/OTPGenerator.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+	<error line="6" column="1" severity="warning" message="dev.turingcomplete.kotlinonetimepassword.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/PermissionsHelper.kt">
+	<error line="53" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/PermissionsHelper.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/BarcodeDatabase.kt">
+	<error line="5" column="1" severity="warning" message="androidx.room.* is a wildcard import. Replace it with fully qualified imports." source="detekt.WildcardImport" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/RotationHelper.kt">
+	<error line="35" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/RotationHelper.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+<file name="QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/SupportedBarcodeFormats.kt">
+	<error line="21" column="2" severity="warning" message="The file QRCode/app/src/main/java/com/sa/qrcode/scanner/usecase/SupportedBarcodeFormats.kt is not ending with a new line." source="detekt.NewLineAtEndOfFile" />
+</file>
+</checkstyle>

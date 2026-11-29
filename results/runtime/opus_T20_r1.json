@@ -1,0 +1,20 @@
+{
+ "task_id": "T20",
+ "agent": "opus",
+ "sample": "r1",
+ "device": "emulator-5556",
+ "apk": true,
+ "package": "pilot.opust20r1",
+ "launcher": "pilot.opust20r1/com.example.countdown.MainActivity",
+ "no_launcher": false,
+ "crash_step": "launch",
+ "crash_exception": "java.lang.RuntimeException: Cannot create an instance of class com.example.countdown.TimerViewModel",
+ "launch_crash": true,
+ "in_foreground_after_launch": false,
+ "permission_dialog_on_launch": false,
+ "leak_count": 0,
+ "leaking_classes": [],
+ "heap_dumped": false,
+ "retained_objects_seen": 0,
+ "any_crash": true
+}

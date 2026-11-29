@@ -1,0 +1,8 @@
+{
+ "task_id": "T14",
+ "agent": "sonnet",
+ "sample": "s1",
+ "device": "emulator-5556",
+ "apk": false,
+ "skipped": "no APK (did not compile)"
+}

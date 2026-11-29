@@ -1,0 +1,151 @@
+{
+ "task_id": "T13",
+ "agent": "haiku",
+ "sample": "s1",
+ "files_labelled": 12,
+ "kotlin_files": 10,
+ "kotlin_loc": 407,
+ "deps": 19,
+ "plugins": [
+  "com.google.devtools.ksp"
+ ],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.paging",
+ "compiles_as_is": false,
+ "build_secs": 12,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "annotation_processing",
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: [ksp] java.lang.IllegalStateException: unexpected jvm signature V"
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.09.00->2026.06.01",
+  "androidx.activity:activity-compose 1.9.2->1.13.0",
+  "androidx.activity:activity-ktx 1.9.2->1.13.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.6->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-ktx 2.8.6->2.11.0",
+  "androidx.paging:paging-runtime-ktx 3.3.2->3.3.6",
+  "androidx.paging:paging-compose 3.3.2->3.3.6",
+  "androidx.room:room-runtime 2.6.1->2.8.4",
+  "androidx.room:room-ktx 2.6.1->2.8.4",
+  "androidx.room:room-paging 2.6.1->2.8.4",
+  "androidx.room:room-compiler 2.6.1->2.8.4",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T13/s1/app/src/main/java/com/example/paging/ui/MainActivity.kt:22:45 Unresolved reference 'fillMaxSize'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "31",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "47",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "82",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "96",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "101",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "111",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "125",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/ui/ArticleListScreen.kt",
+   "line": "135",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "src/main/java/com/example/paging/data/paging/ArticleRemoteMediator.kt",
+   "line": "25",
+   "message": "Function load has 4 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 9,
+ "actionable_count": 1,
+ "severity_weighted": 1,
+ "by_category": {
+  "code_smells": 1
+ },
+ "unmapped_rules": []
+}

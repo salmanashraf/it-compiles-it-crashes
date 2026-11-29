@@ -1,0 +1,70 @@
+{
+ "task_id": "T16",
+ "agent": "haiku",
+ "sample": "s1",
+ "files_labelled": 5,
+ "kotlin_files": 3,
+ "kotlin_loc": 187,
+ "deps": 9,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.videoplayer",
+ "compiles_as_is": false,
+ "build_secs": 11,
+ "build_errors_as_is": {
+  "kotlin_errors": 2,
+  "unresolved_refs": 2,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T16/s1/app/src/main/java/com/example/videoplayer/VideoPlayerScreen.kt:9:47 Unresolved reference 'Pause'.",
+   "e: projects/haiku/T16/s1/app/src/main/java/com/example/videoplayer/VideoPlayerScreen.kt:87:65 Unresolved reference 'Pause'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.09.00->2026.06.01",
+  "androidx.activity:activity-compose 1.9.2->1.13.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.6->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.6->2.11.0",
+  "androidx.media3:media3-exoplayer 1.4.1->1.11.1",
+  "androidx.media3:media3-ui 1.4.1->1.11.1"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 2,
+  "unresolved_refs": 2,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T16/s1/app/src/main/java/com/example/videoplayer/VideoPlayerScreen.kt:9:47 Unresolved reference 'Pause'.",
+   "e: projects/haiku/T16/s1/app/src/main/java/com/example/videoplayer/VideoPlayerScreen.kt:87:65 Unresolved reference 'Pause'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/videoplayer/VideoPlayerScreen.kt",
+   "line": "32",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 1,
+ "actionable_count": 0,
+ "severity_weighted": 0,
+ "by_category": {},
+ "unmapped_rules": []
+}

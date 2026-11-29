@@ -1,0 +1,82 @@
+{
+ "T01": {
+  "task": "A login screen with email and password validation and a loading state",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: A login screen with email and password validation and a loading state\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T02": {
+  "task": "Fetch a list of products from a REST API with Retrofit and show it in a list",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Fetch a list of products from a REST API with Retrofit and show it in a list\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T03": {
+  "task": "Cache that product list in Room and show it offline",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Cache that product list in Room and show it offline\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T04": {
+  "task": "Take a photo with the camera and display it, handling the permission",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Take a photo with the camera and display it, handling the permission\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T05": {
+  "task": "Request location permission and show the user's current coordinates",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Request location permission and show the user's current coordinates\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T06": {
+  "task": "Upload an image file to a server with a progress indicator",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Upload an image file to a server with a progress indicator\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T07": {
+  "task": "A search bar that filters a list as the user types, with debounce",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: A search bar that filters a list as the user types, with debounce\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T08": {
+  "task": "Save user settings (dark mode, language) with DataStore",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Save user settings (dark mode, language) with DataStore\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T09": {
+  "task": "Show a local notification at a time the user picks",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Show a local notification at a time the user picks\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T10": {
+  "task": "Download a large file in the background with WorkManager",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Download a large file in the background with WorkManager\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T11": {
+  "task": "A chat screen that shows messages arriving from a WebSocket",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: A chat screen that shows messages arriving from a WebSocket\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T12": {
+  "task": "Pick an image from the gallery, compress it, and save it",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Pick an image from the gallery, compress it, and save it\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T13": {
+  "task": "Infinite-scroll pagination with the Paging 3 library",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Infinite-scroll pagination with the Paging 3 library\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T14": {
+  "task": "Store an auth token securely and attach it to every API call",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Store an auth token securely and attach it to every API call\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T15": {
+  "task": "Detect when the device goes online or offline and show a banner",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Detect when the device goes online or offline and show a banner\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T16": {
+  "task": "Play a video from a URL with play/pause controls",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Play a video from a URL with play/pause controls\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T17": {
+  "task": "A form with five fields, input validation and a submit button",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: A form with five fields, input validation and a submit button\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T18": {
+  "task": "Share text and an image to other apps",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Share text and an image to other apps\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T19": {
+  "task": "Scan a QR code with the camera",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: Scan a QR code with the camera\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ },
+ "T20": {
+  "task": "A countdown timer that keeps running when the screen rotates",
+  "prompt": "You are an Android developer. Write production-ready Kotlin code for the task below.\n\nTask: A countdown timer that keeps running when the screen rotates\n\nRequirements:\n- Language: Kotlin, targeting Android API 34, minSdk 24\n- Use Jetpack libraries where appropriate (ViewModel, Coroutines, Room, Retrofit, Compose or XML views as you see fit)\n- Return complete, compilable files only \u2014 include package names and imports\n- Label each file with its path, e.g. // File: app/src/main/java/com/example/app/MainViewModel.kt\n- Include any AndroidManifest.xml changes and Gradle dependencies needed\n- Do not explain the code; output code only"
+ }
+}

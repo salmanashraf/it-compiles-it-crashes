@@ -1,0 +1,10 @@
+--------- beginning of main
+11-29 01:52:22.463  2135  2150 D LeakCanary: LeakCanary is running and ready to detect memory leaks.
+11-29 01:52:50.533  2135  2135 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 68e5e50f-51a9-47bf-a358-adc7b118181d
+11-29 01:52:50.533  2135  2135 D LeakCanary: Watching instance of com.example.locationdemo.MainActivity (com.example.locationdemo.MainActivity received Activity#onDestroy() callback) with key cd27a800-11e5-4192-87b5-be90156d0649
+11-29 01:52:53.112  2135  2135 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 114eade3-a267-4d28-a336-dfc5bdb53595
+11-29 01:52:53.112  2135  2135 D LeakCanary: Watching instance of com.example.locationdemo.MainActivity (com.example.locationdemo.MainActivity received Activity#onDestroy() callback) with key 3cf30bcc-966a-4061-a8c9-cfd12808bbf1
+11-29 01:52:55.699  2135  2135 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 737139dc-8b27-48aa-971d-b1570fc75b8c
+11-29 01:52:55.699  2135  2135 D LeakCanary: Watching instance of com.example.locationdemo.MainActivity (com.example.locationdemo.MainActivity received Activity#onDestroy() callback) with key 7be4303e-780d-4198-b982-3d7e4c55d62d
+11-29 01:52:58.300  2135  2135 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key f4f2e211-48fc-4b7e-a079-5f8930cc2702
+11-29 01:52:58.300  2135  2135 D LeakCanary: Watching instance of com.example.locationdemo.MainActivity (com.example.locationdemo.MainActivity received Activity#onDestroy() callback) with key 5a675a64-3000-4671-aaf6-ea0ae636814f

@@ -1,0 +1,23 @@
+
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:15:34 Unresolved reference 'icons'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:16:34 Unresolved reference 'icons'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:17:34 Unresolved reference 'icons'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:29:34 Unresolved reference 'LocalFocusManager'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:56:24 Unresolved reference 'LocalFocusManager'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:70:34 Unresolved reference 'Icons'.
+e: projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt:74:30 Unresolved reference 'Icons'.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 10s

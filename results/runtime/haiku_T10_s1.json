@@ -1,0 +1,8 @@
+{
+ "task_id": "T10",
+ "agent": "haiku",
+ "sample": "s1",
+ "device": "emulator-5556",
+ "apk": false,
+ "skipped": "no APK (did not compile)"
+}

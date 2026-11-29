@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/haiku/T17/s1/app/src/main/java/com/example/app/form/FormScreen.kt">
+	<error line="177" column="26" severity="warning" message="The function FormTextField(label: String, value: String, error: String?, enabled: Boolean, onValueChange: (String) -&gt; Unit, keyboardOptions: KeyboardOptions, keyboardActions: KeyboardActions, visualTransformation: VisualTransformation) has too many parameters. The current threshold is set to 6." source="detekt.LongParameterList" />
+	<error line="42" column="5" severity="warning" message="The function FormScreen is too long (120). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="42" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="177" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/haiku/T17/s1/app/src/main/java/com/example/app/form/FormViewModel.kt">
+	<error line="61" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="22" column="15" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

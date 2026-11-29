@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchViewModel.kt">
+	<error line="62" column="18" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+</file>
+<file name="projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/ui/SearchScreen.kt">
+	<error line="38" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="50" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="122" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="146" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="146" column="13" severity="warning" message="Private function `SearchScreenPreview` is unused." source="detekt.UnusedPrivateMember" />
+</file>
+<file name="projects/sonnet/T07/s1/app/src/main/java/com/example/searchdemo/data/ItemRepository.kt">
+	<error line="50" column="15" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

@@ -1,0 +1,34 @@
+{
+ "QRCode (XML views)": {
+  "kotlin_files": 142,
+  "kotlin_loc": 9465,
+  "detekt_total": 458,
+  "detekt_actionable": 232,
+  "actionable_per_kloc": 24.5,
+  "by_category": {
+   "code_smells": 232
+  }
+ },
+ "ImageToPdf (Compose)": {
+  "kotlin_files": 72,
+  "kotlin_loc": 12470,
+  "detekt_total": 804,
+  "detekt_actionable": 627,
+  "actionable_per_kloc": 50.3,
+  "by_category": {
+   "compose": 40,
+   "code_smells": 587
+  }
+ },
+ "TokRecap (KMP, Compose)": {
+  "kotlin_files": 79,
+  "kotlin_loc": 9904,
+  "detekt_total": 770,
+  "detekt_actionable": 569,
+  "actionable_per_kloc": 57.5,
+  "by_category": {
+   "compose": 48,
+   "code_smells": 521
+  }
+ }
+}

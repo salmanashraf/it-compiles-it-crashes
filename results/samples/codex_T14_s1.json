@@ -1,0 +1,101 @@
+{
+ "task_id": "T14",
+ "agent": "codex",
+ "sample": "s1",
+ "files_labelled": 10,
+ "kotlin_files": 5,
+ "kotlin_loc": 253,
+ "deps": 3,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 38,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T14/s1/app/src/main/java/com/example/app/auth/SecureTokenStore.kt:88:42 Too many arguments for 'fun InputStream.readBytes(): ByteArray'."
+  ]
+ },
+ "trivial_fixes": [
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.9.0->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T14/s1/app/src/main/java/com/example/app/auth/SecureTokenStore.kt:88:42 Too many arguments for 'fun InputStream.readBytes(): ByteArray'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "auth/SecureTokenStore.kt",
+   "line": "153",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "23",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "24",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "25",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "AppContainer.kt",
+   "line": "26",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 5,
+ "actionable_count": 5,
+ "severity_weighted": 5,
+ "by_category": {
+  "code_smells": 5
+ },
+ "unmapped_rules": []
+}

@@ -1,0 +1,16 @@
+devices: ['emulator-5556', 'emulator-5558']
+emulator-5556 haiku/T04/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5558 haiku/T05/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5558 haiku/T14/r1: crash=None step=None leaks=None perm=None skipped=no APK (did not compile)
+emulator-5556 haiku/T10/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5556 sonnet/T04/r1: crash=None step=None leaks=None perm=None skipped=no APK (did not compile)
+emulator-5558 haiku/T20/r1: crash=False step=None leaks=0 perm=False skipped=None
+emulator-5556 sonnet/T05/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5556 sonnet/T14/r1: crash=None step=None leaks=None perm=None skipped=no APK (did not compile)
+emulator-5558 sonnet/T10/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5558 opus/T04/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5556 sonnet/T20/r1: crash=False step=None leaks=0 perm=False skipped=None
+emulator-5558 opus/T05/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5556 opus/T10/r1: crash=False step=None leaks=0 perm=True skipped=None
+emulator-5556 opus/T20/r1: crash=True step=launch leaks=0 perm=None skipped=None
+emulator-5558 opus/T14/r1: crash=False step=None leaks=0 perm=False skipped=None

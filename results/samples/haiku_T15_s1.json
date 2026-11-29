@@ -1,0 +1,71 @@
+{
+ "task_id": "T15",
+ "agent": "haiku",
+ "sample": "s1",
+ "files_labelled": 1,
+ "kotlin_files": 1,
+ "kotlin_loc": 55,
+ "deps": 0,
+ "plugins": [],
+ "manifest_mode": "template_only",
+ "missing_app_gradle": 1,
+ "missing_manifest": 1,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app.connectivity",
+ "compiles_as_is": false,
+ "build_secs": 20,
+ "build_errors_as_is": {
+  "kotlin_errors": 14,
+  "unresolved_refs": 14,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:8:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:9:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:10:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:11:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:12:8 Unresolved reference 'kotlinx'."
+  ]
+ },
+ "trivial_fixes": [],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 14,
+  "unresolved_refs": 14,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:8:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:9:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:10:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:11:8 Unresolved reference 'kotlinx'.",
+   "e: projects/haiku/T15/s1/app/src/main/java/com/example/app/connectivity/ConnectivityObserver.kt:12:8 Unresolved reference 'kotlinx'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "connectivity/ConnectivityObserver.kt",
+   "line": "29",
+   "message": "Function currentlyOnline has 3 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 1,
+ "actionable_count": 1,
+ "severity_weighted": 1,
+ "by_category": {
+  "code_smells": 1
+ },
+ "unmapped_rules": []
+}

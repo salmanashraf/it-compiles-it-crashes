@@ -1,0 +1,241 @@
+{
+ "task_id": "T07",
+ "agent": "codex",
+ "sample": "s1",
+ "files_labelled": 8,
+ "kotlin_files": 2,
+ "kotlin_loc": 234,
+ "deps": 9,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.search",
+ "compiles_as_is": false,
+ "build_secs": 101,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T07/s1/app/src/main/java/com/example/search/MainActivity.kt:14:43 Cannot access 'val RowColumnParentData?.weight: Float': it is internal in file."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.06.00->2026.06.01",
+  "androidx.activity:activity-compose 1.9.0->1.13.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.3->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.3->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-savedstate 2.8.3->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/codex/T07/s1/app/src/main/java/com/example/search/MainActivity.kt:14:43 Cannot access 'val RowColumnParentData?.weight: Float': it is internal in file."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/MainActivity.kt",
+   "line": "51",
+   "message": "The function SearchScreen is too long (100). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/MainActivity.kt",
+   "line": "51",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "37",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "38",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "39",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "40",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "41",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "42",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "43",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "44",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "45",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "46",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "47",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "48",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "49",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "50",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "51",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "52",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "53",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/search/SearchViewModel.kt",
+   "line": "54",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 20,
+ "actionable_count": 19,
+ "severity_weighted": 19,
+ "by_category": {
+  "code_smells": 19
+ },
+ "unmapped_rules": []
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/opus/T05/s1/app/src/main/java/com/example/app/LocationScreen.kt">
+	<error line="44" column="5" severity="warning" message="This @Composable function emits content but doesn&apos;t have a modifier parameter.
+See https://mrmans0n.github.io/compose-rules/rules/#when-should-i-expose-modifier-parameters for more information." source="detekt.ModifierMissing" />
+	<error line="148" column="13" severity="warning" message="Composable functions should only be emitting content into the composition from one source at their top level.
+See https://mrmans0n.github.io/compose-rules/rules/#do-not-emit-multiple-pieces-of-content for more information." source="detekt.MultipleEmitters" />
+	<error line="44" column="5" severity="warning" message="The function LocationScreen is too long (93). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="44" column="5" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="148" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/opus/T05/s1/app/src/main/java/com/example/app/MainViewModel.kt">
+	<error line="76" column="22" severity="warning" message="The caught exception is too generic. Prefer catching specific exceptions to the case that is currently handled." source="detekt.TooGenericExceptionCaught" />
+	<error line="72" column="22" severity="warning" message="The caught exception is swallowed. The original exception could be lost." source="detekt.SwallowedException" />
+</file>
+<file name="projects/opus/T05/s1/app/src/main/java/com/example/app/LocationRepository.kt">
+	<error line="46" column="17" severity="warning" message="Too many throw statements in the function getCurrentLocation. The maximum number of allowed throw statements is 2." source="detekt.ThrowsCount" />
+</file>
+</checkstyle>

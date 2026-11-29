@@ -1,0 +1,359 @@
+{
+ "task_id": "T10",
+ "agent": "sonnet",
+ "sample": "s2",
+ "files_labelled": 6,
+ "kotlin_files": 4,
+ "kotlin_loc": 381,
+ "deps": 12,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": true,
+ "build_secs": 23,
+ "build_errors_as_is": null,
+ "trivial_fixes": [],
+ "compiles_after_trivial_fixes": true,
+ "lint_ran": true,
+ "issues": [
+  {
+   "tool": "lint",
+   "id": "OldTargetApi",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "16",
+   "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "AndroidGradlePluginVersion",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "gradle-wrapper.properties",
+   "line": "4",
+   "message": "A newer version of Gradle than 9.5.0 is available: 9.9.3",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "41",
+   "message": "A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "42",
+   "message": "A newer version of androidx.activity:activity-compose than 1.9.1 is available: 1.13.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "43",
+   "message": "A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.4 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "44",
+   "message": "A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.4 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "45",
+   "message": "A newer version of androidx.work:work-runtime-ktx than 2.9.1 is available: 2.12.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "48",
+   "message": "A newer version of androidx.compose:compose-bom than 2024.06.00 is available: 2026.11.01",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "46",
+   "message": "A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.5.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "47",
+   "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.8.1 is available: 1.11.0",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "54",
+   "message": "A newer version of com.squareup.leakcanary:leakcanary-android than 2.10 is available: 2.14",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/backup_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.backup_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/data_extraction_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.data_extraction_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher_round.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher_round` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/strings.xml",
+   "line": "3",
+   "message": "The resource `R.string.app_name` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/themes.xml",
+   "line": "3",
+   "message": "The resource `R.style.Theme_PilotApp` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "MissingApplicationIcon",
+   "severity": "Warning",
+   "lint_category": "Usability:Icons",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "11",
+   "message": "Should explicitly set `android:icon`, there is no default",
+   "category": "harness"
+  },
+  {
+   "tool": "detekt",
+   "id": "CyclomaticComplexMethod",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "73",
+   "message": "The function download appears to be too complex based on Cyclomatic Complexity (complexity: 18). Defined complexity threshold for methods is set to '15'",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "SwallowedException",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "67",
+   "message": "The caught exception is swallowed. The original exception could be lost.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "35",
+   "message": "Function doWork has 4 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "61",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "61",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "61",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "61",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "81",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "90",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "116",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadWorker.kt",
+   "line": "160",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "48",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "101",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "MainActivity.kt",
+   "line": "101",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "MainViewModel.kt",
+   "line": "19",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "download/DownloadRepository.kt",
+   "line": "48",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 18,
+ "detekt_issues": 16,
+ "actionable_count": 15,
+ "severity_weighted": 15,
+ "by_category": {
+  "code_smells": 15
+ },
+ "unmapped_rules": []
+}

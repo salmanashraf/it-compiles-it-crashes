@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="4.3">
+<file name="projects/codex/T13/s1/app/src/main/java/com/example/paging/MainActivity.kt">
+	<error line="54" column="13" severity="warning" message="The function ProductsScreen is too long (135). The maximum length is 60." source="detekt.LongMethod" />
+	<error line="54" column="13" severity="warning" message="The function ProductsScreen appears to be too complex based on Cyclomatic Complexity (complexity: 19). Defined complexity threshold for methods is set to &apos;15&apos;" source="detekt.CyclomaticComplexMethod" />
+	<error line="54" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="198" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+	<error line="210" column="13" severity="warning" message="Function names should match the pattern: [a-z][a-zA-Z0-9]*" source="detekt.FunctionNaming" />
+</file>
+<file name="projects/codex/T13/s1/app/src/main/java/com/example/paging/data/ProductsPagingSource.kt">
+	<error line="22" column="17" severity="warning" message="This condition is too complex (4). Defined complexity threshold for conditions is set to &apos;4&apos;" source="detekt.ComplexCondition" />
+	<error line="54" column="18" severity="warning" message="Function getRefreshKey has 3 return statements which exceeds the limit of 2." source="detekt.ReturnCount" />
+</file>
+<file name="projects/codex/T13/s1/app/src/main/java/com/example/paging/PagingApplication.kt">
+	<error line="14" column="29" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="15" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+	<error line="16" column="26" severity="warning" message="This expression contains a magic number. Consider defining it to a well named constant." source="detekt.MagicNumber" />
+</file>
+</checkstyle>

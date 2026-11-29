@@ -1,0 +1,59 @@
+e: [ksp] ModuleProcessingStep was unable to process 'com.example.chat.di.DatabaseModule' because 'ChatDatabase' could not be resolved.
+
+Dependency trace:
+    => element (OBJECT): com.example.chat.di.DatabaseModule
+    => element (METHOD): provideChatDatabase(android.content.Context)
+    => type (ERROR return type): ChatDatabase
+
+If type 'ChatDatabase' is a generated type, check above for compilation errors that may have prevented the type from being generated. Otherwise, ensure that type 'ChatDatabase' is on your classpath.
+e: [ksp] BindingMethodProcessingStep was unable to process 'provideChatDatabase(android.content.Context)' because 'ChatDatabase' could not be resolved.
+
+Dependency trace:
+    => element (OBJECT): com.example.chat.di.DatabaseModule
+    => element (METHOD): provideChatDatabase(android.content.Context)
+    => type (ERROR return type): ChatDatabase
+
+If type 'ChatDatabase' is a generated type, check above for compilation errors that may have prevented the type from being generated. Otherwise, ensure that type 'ChatDatabase' is on your classpath.
+e: [ksp] BindingMethodProcessingStep was unable to process 'provideChatDao(ChatDatabase)' because 'ChatDatabase' could not be resolved.
+
+Dependency trace:
+    => element (OBJECT): com.example.chat.di.DatabaseModule
+    => element (METHOD): provideChatDatabase(android.content.Context)
+    => type (ERROR return type): ChatDatabase
+
+If type 'ChatDatabase' is a generated type, check above for compilation errors that may have prevented the type from being generated. Otherwise, ensure that type 'ChatDatabase' is on your classpath.
+
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:processDebugResources' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     ERROR: projects/haiku/T11/s1/app/src/main/AndroidManifest.xml:7:5-21:19: AAPT: error: resource style/Theme.App (aka pilot.haikut11s1:style/Theme.App) not found.
+         
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:kspDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing com.google.devtools.ksp.gradle.KspAAWorkerAction
+   > KSP failed with exit code: PROCESSING_ERROR
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 13s

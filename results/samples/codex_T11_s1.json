@@ -1,0 +1,411 @@
+{
+ "task_id": "T11",
+ "agent": "codex",
+ "sample": "s1",
+ "files_labelled": 12,
+ "kotlin_files": 6,
+ "kotlin_loc": 452,
+ "deps": 13,
+ "plugins": [
+  "com.google.devtools.ksp"
+ ],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.websocketchat",
+ "compiles_as_is": false,
+ "build_secs": 93,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 0,
+  "error_kinds": [
+   "annotation_processing",
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: [ksp] java.lang.IllegalStateException: unexpected jvm signature V"
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.compose:compose-bom 2024.06.00->2026.06.01",
+  "androidx.activity:activity-compose 1.9.0->1.13.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.7.0->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.7.0->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.7.0->2.11.0",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.8.1->1.11.0",
+  "androidx.room:room-runtime 2.6.1->2.8.4",
+  "androidx.room:room-ktx 2.6.1->2.8.4",
+  "androidx.room:room-compiler 2.6.1->2.8.4"
+ ],
+ "compiles_after_trivial_fixes": true,
+ "build_errors_after_fixes": null,
+ "lint_ran": true,
+ "issues": [
+  {
+   "tool": "lint",
+   "id": "OldTargetApi",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "16",
+   "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "AndroidGradlePluginVersion",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "gradle-wrapper.properties",
+   "line": "4",
+   "message": "A newer version of Gradle than 9.5.0 is available: 9.9.3",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "42",
+   "message": "A newer version of androidx.compose:compose-bom than 2026.06.01 is available: 2026.11.01",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "47",
+   "message": "A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.11.0 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "48",
+   "message": "A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.11.0 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "49",
+   "message": "A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.11.0 is available: 2.11.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "52",
+   "message": "A newer version of androidx.room:room-runtime than 2.8.4 is available: 2.8.5",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "53",
+   "message": "A newer version of androidx.room:room-ktx than 2.8.4 is available: 2.8.5",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "GradleDependency",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "54",
+   "message": "A newer version of androidx.room:room-compiler than 2.8.4 is available: 2.8.5",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "51",
+   "message": "A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.5.1",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "NewerVersionAvailable",
+   "severity": "Warning",
+   "lint_category": "Correctness",
+   "file": "build.gradle.kts",
+   "line": "56",
+   "message": "A newer version of com.squareup.leakcanary:leakcanary-android than 2.10 is available: 2.14",
+   "category": "dependencies"
+  },
+  {
+   "tool": "lint",
+   "id": "DataExtractionRules",
+   "severity": "Warning",
+   "lint_category": "Security",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "8",
+   "message": "The attribute `android:allowBackup` is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute `android:dataExtractionRules` specifying an `@xml` res",
+   "category": "security"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/backup_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.backup_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/xml/data_extraction_rules.xml",
+   "line": "2",
+   "message": "The resource `R.xml.data_extraction_rules` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/mipmap/ic_launcher_round.xml",
+   "line": "2",
+   "message": "The resource `R.mipmap.ic_launcher_round` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/strings.xml",
+   "line": "3",
+   "message": "The resource `R.string.app_name` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "UnusedResources",
+   "severity": "Warning",
+   "lint_category": "Performance",
+   "file": "src/main/res/values/themes.xml",
+   "line": "3",
+   "message": "The resource `R.style.Theme_PilotApp` appears to be unused",
+   "category": "harness"
+  },
+  {
+   "tool": "lint",
+   "id": "MissingApplicationIcon",
+   "severity": "Warning",
+   "lint_category": "Usability:Icons",
+   "file": "src/main/AndroidManifest.xml",
+   "line": "6",
+   "message": "Should explicitly set `android:icon`, there is no default",
+   "category": "harness"
+  },
+  {
+   "tool": "detekt",
+   "id": "ComplexCondition",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "78",
+   "message": "This condition is too complex (7). Defined complexity threshold for conditions is set to '4'",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "ReturnCount",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "68",
+   "message": "Function decode has 5 return statements which exceeds the limit of 2.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "54",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "54",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "55",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "57",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "58",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "60",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "60",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "78",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "79",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatRepository.kt",
+   "line": "80",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "LongMethod",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/MainActivity.kt",
+   "line": "56",
+   "message": "The function ChatScreen is too long (86). The maximum length is 60.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/MainActivity.kt",
+   "line": "56",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/MainActivity.kt",
+   "line": "152",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/MainActivity.kt",
+   "line": "65",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatSocket.kt",
+   "line": "83",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "src/main/java/com/example/websocketchat/ChatSocket.kt",
+   "line": "85",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 19,
+ "detekt_issues": 18,
+ "actionable_count": 17,
+ "severity_weighted": 17,
+ "by_category": {
+  "security": 1,
+  "code_smells": 16
+ },
+ "unmapped_rules": []
+}

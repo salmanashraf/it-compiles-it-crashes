@@ -1,0 +1,31 @@
+{
+ "task_id": "T20",
+ "agent": "sonnet",
+ "sample": "s1",
+ "device": "emulator-5556",
+ "apk": true,
+ "package": "pilot.sonnett20s1",
+ "launcher": "pilot.sonnett20s1/com.example.countdown.MainActivity",
+ "no_launcher": false,
+ "launch_crash": false,
+ "in_foreground_after_launch": true,
+ "permission_dialog_on_launch": false,
+ "action_button": "Start",
+ "permission_requested": false,
+ "timer": {
+  "initial": "00:54",
+  "running": "00:48",
+  "after_rotation": "00:42",
+  "after_rotation_back": "00:37",
+  "start_tapped": false
+ },
+ "rotation_state_lost": false,
+ "timer_stopped": false,
+ "rotation_crash": false,
+ "background_crash": false,
+ "leak_count": 0,
+ "leaking_classes": [],
+ "heap_dumped": false,
+ "retained_objects_seen": 0,
+ "any_crash": false
+}

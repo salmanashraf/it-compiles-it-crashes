@@ -1,0 +1,104 @@
+
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:5:26 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:6:26 Unresolved reference 'viewModels'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:7:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:8:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:9:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:10:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:11:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:12:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:13:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:14:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:15:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:16:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:17:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:18:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:19:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:20:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:21:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:22:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:23:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:24:17 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:25:27 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:31:45 Unresolved reference 'viewModels'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:35:9 Unresolved reference 'setContent'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:36:13 Unresolved reference 'MaterialTheme'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:37:17 Unresolved reference 'Surface'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:37:36 Unresolved reference 'Modifier'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:38:50 Unresolved reference 'collectAsStateWithLifecycle'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:39:31 Unresolved reference 'loggedIn'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:50:2 Unresolved reference 'Composable'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:52:18 Unresolved reference 'remember'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:52:29 Unresolved reference 'mutableStateOf'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:53:21 Unresolved reference 'remember'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:53:32 Unresolved reference 'mutableStateOf'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:54:5 Unresolved reference 'Column'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:55:20 Unresolved reference 'Modifier'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:55:54 Unresolved reference 'dp'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:56:31 Unresolved reference 'Arrangement'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:56:55 Unresolved reference 'dp'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:56:68 Unresolved reference 'compose'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:58:9 Unresolved reference 'OutlinedTextField'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:58:44 Unresolved reference 'it'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:58:60 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:59:9 Unresolved reference 'OutlinedTextField'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:60:36 Unresolved reference 'it'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:61:23 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:63:36 Unresolved reference 'PasswordVisualTransformation'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:65:9 Unresolved reference 'Button'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:66:13 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:68:28 Unresolved reference 'CircularProgressIndicator'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:69:22 Cannot infer type for type parameter 'R'. Specify it explicitly.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:69:28 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:69:45 Unresolved reference 'MaterialTheme'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:73:2 Unresolved reference 'Composable'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:75:5 Unresolved reference 'Column'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:76:20 Unresolved reference 'Modifier'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:76:54 Unresolved reference 'dp'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:77:31 Unresolved reference 'Arrangement'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:77:55 Unresolved reference 'dp'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:79:28 Unresolved reference 'CircularProgressIndicator'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:80:24 Cannot infer type for type parameter 'R'. Specify it explicitly.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:81:13 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:82:13 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:84:22 Cannot infer type for type parameter 'R'. Specify it explicitly.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:85:13 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:85:30 Unresolved reference 'MaterialTheme'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:86:13 Unresolved reference 'Button'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:86:41 Unresolved reference 'Text'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:88:9 Unresolved reference 'Button'.
+e: projects/sonnet/T14/s1/app/src/main/java/com/example/app/MainActivity.kt:88:38 Unresolved reference 'Text'.
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:processDebugResources' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     ERROR: projects/sonnet/T14/s1/app/src/main/AndroidManifest.xml:6:5-23:19: AAPT: error: resource style/Theme.App (aka pilot.sonnett14s1:style/Theme.App) not found.
+         
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 13s

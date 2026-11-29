@@ -1,0 +1,109 @@
+{
+ "task_id": "T08",
+ "agent": "haiku",
+ "sample": "s1",
+ "files_labelled": 10,
+ "kotlin_files": 6,
+ "kotlin_loc": 232,
+ "deps": 13,
+ "plugins": [],
+ "manifest_mode": "model_full",
+ "missing_app_gradle": 0,
+ "missing_manifest": 0,
+ "missing_launcher": 0,
+ "unresolved_aliases": [],
+ "skipped_dep_lines": [],
+ "refusal_or_noncode": 0,
+ "namespace": "com.example.app",
+ "compiles_as_is": false,
+ "build_secs": 13,
+ "build_errors_as_is": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T08/s1/app/src/main/java/com/example/app/MainActivity.kt:25:45 Unresolved reference 'fillMaxSize'."
+  ]
+ },
+ "trivial_fixes": [
+  "androidx.core:core-ktx 1.15.0->1.19.0",
+  "androidx.appcompat:appcompat 1.7.0->1.7.1",
+  "androidx.activity:activity-compose 1.9.3->1.13.0",
+  "androidx.compose:compose-bom 2024.12.01->2026.06.01",
+  "androidx.lifecycle:lifecycle-viewmodel-ktx 2.8.7->2.11.0",
+  "androidx.lifecycle:lifecycle-viewmodel-compose 2.8.7->2.11.0",
+  "androidx.lifecycle:lifecycle-runtime-compose 2.8.7->2.11.0",
+  "androidx.datastore:datastore-preferences 1.1.1->1.2.1",
+  "org.jetbrains.kotlinx:kotlinx-coroutines-android 1.9.0->1.11.0"
+ ],
+ "compiles_after_trivial_fixes": false,
+ "build_errors_after_fixes": {
+  "kotlin_errors": 1,
+  "unresolved_refs": 1,
+  "error_kinds": [
+   "kotlin_compile"
+  ],
+  "first_errors": [
+   "e: projects/haiku/T08/s1/app/src/main/java/com/example/app/MainActivity.kt:25:45 Unresolved reference 'fillMaxSize'."
+  ]
+ },
+ "lint_ran": false,
+ "issues": [
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/settings/SettingsScreen.kt",
+   "line": "29",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/settings/SettingsScreen.kt",
+   "line": "64",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/settings/SettingsScreen.kt",
+   "line": "73",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "FunctionNaming",
+   "severity": "warning",
+   "file": "ui/theme/AppTheme.kt",
+   "line": "11",
+   "message": "Function names should match the pattern: [a-z][a-zA-Z0-9]*",
+   "category": "style"
+  },
+  {
+   "tool": "detekt",
+   "id": "MagicNumber",
+   "severity": "warning",
+   "file": "ui/settings/SettingsViewModel.kt",
+   "line": "23",
+   "message": "This expression contains a magic number. Consider defining it to a well named constant.",
+   "category": "code_smells"
+  }
+ ],
+ "lint_errors": 0,
+ "lint_warnings": 0,
+ "detekt_issues": 5,
+ "actionable_count": 1,
+ "severity_weighted": 1,
+ "by_category": {
+  "code_smells": 1
+ },
+ "unmapped_rules": []
+}
