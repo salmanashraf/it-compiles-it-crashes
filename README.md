@@ -37,7 +37,8 @@ Full tables: [`results/summary.md`](results/summary.md).
 | `reports/<agent>/<task>/<sample>/` | Build logs, Lint XML and detekt XML for every sample |
 | `results/samples/*.json` | One record per sample; `results/results.csv` flattens them |
 | `results/runtime/*.json`, `runtime/` | Emulator results, LeakCanary output and crash logs. Screenshots are not included. |
-| `results/manual/*.json` | Manual review findings for the risky tasks |
+| `results/manual/*.json` | Defects flagged by the LLM reviewer (Claude Opus) for the risky tasks |
+| `results/second-review/review.json` | A second, independent model review of each flag: 37 of 43 upheld, severity κ = 0.77 |
 | `results/baseline.json` | detekt on three human-written apps. The apps themselves are private and not included. |
 | `results/codex-runs.csv` | Codex CLI version and timing per run |
 
@@ -85,7 +86,7 @@ python3 -I scripts/summarise.py
   - multi-line `buildConfigField` calls;
   - the Compose compiler applied to apps built only with XML views;
   - an `<?xml ...?>` header written above a file marker.
-- **Manual review.** The reviewer was an LLM (Claude Opus 5.5). A finding counts as caught by the tools only when a tool issue in the same file addresses the same defect; see `scripts/summarise.py`.
+- **Defect review.** The reviewer was an LLM (Claude Opus 5.5), and a second, independent model review re-judged every flag (`results/second-review/`). Neither is a human check. A finding counts as caught by the tools only when a tool issue in the same file addresses the same defect; see `scripts/summarise.py`.
 - **Paths.** Absolute local paths in logs have been made relative to the repository root.
 
 ## Licence

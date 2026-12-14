@@ -170,8 +170,8 @@ if any(S["runtime"].values()):
             H(NAMES[a], r["task_id"], "yes" if r.get("apk") else "no", "yes" if r.get("any_crash") else ("–" if not r.get("apk") else "no"),
               r.get("crash_step") or "", "yes" if r.get("permission_requested") else "no", r.get("leak_count", "–"), note[:120])
 if S["manual"]:
-    L.append("\n## Manual review (risky tasks, sample 1) versus the tools\n")
-    H("Agent", "Defects found manually", "High severity", "Missed by Lint and detekt", "High severity missed"); H(*["---"] * 5)
+    L.append("\n## LLM review (risky tasks, sample 1) versus the tools\n")
+    H("Agent", "Defects flagged by LLM reviewer", "High severity", "Missed by Lint and detekt", "High severity missed"); H(*["---"] * 5)
     for a, m in S["manual"].items(): H(NAMES[a], m["total"], m["high"], m["missed_by_tools"], m["high_missed"])
     L.append("")
     for a, m in S["manual"].items():
