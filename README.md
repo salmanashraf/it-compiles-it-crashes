@@ -5,7 +5,7 @@ This repository holds the data and code for the paper *"It Compiles, It Crashes:
 In the study, 20 Android tasks were given to four coding agents (Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5 and OpenAI Codex), with one fixed prompt per task, for 100 answers in all. The pipeline then:
 - built every answer, unedited, in a fixed project;
 - analysed it with Android Lint and detekt;
-- for the five riskiest tasks, ran it on Android emulators, reviewed it manually, and repaired it once by feeding the analyser findings back to the same agent.
+- for the five riskiest tasks, ran it on Android emulators, had an LLM reviewer (Claude Opus 5.5) flag defects, and repaired it once by feeding the analyser findings back to the same agent.
 
 ## Headline results
 
@@ -14,10 +14,10 @@ In the study, 20 Android tasks were given to four coding agents (Claude Haiku 5.
 | Compiles as-is (of 20) | 8 | 13 | 16 | 15 |
 | Compiles after aligning library versions | 9 | 16 | 19 | 17 |
 | Actionable static issues per 1,000 Kotlin lines | 22.3 | 22.6 | 22.3 | 42.1 |
-| Manual defects in the 5 risky answers (missed by tools) | 10 (10) | 15 (15) | 12 (11) | 6 (5) |
+| Defects flagged by the LLM reviewer in the 5 risky answers (missed by tools) | 10 (10) | 15 (15) | 12 (11) | 6 (5) |
 | Actionable issues before → after one repair round | 38 → 8 | 34 → 3 | 51 → 6 | 59 → 7 |
 
-- The tools flagged 2 of the 43 manually found defects. Leaving aside 15 hard-coded strings, they caught 1 of 28.
+- Lint and detekt caught 2 of the 43 defects flagged by the LLM reviewer; none of the 43 was checked by a human. Leaving aside 15 hard-coded strings, they caught 1 of 28.
 - One answer crashed at launch on the emulator (Opus, T20) even though the tools reported only magic-number and modifier warnings for it.
 - One repair round removed all 11 of that answer's reported issues, and the crash survived unchanged.
 
